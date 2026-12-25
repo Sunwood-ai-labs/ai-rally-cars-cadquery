@@ -1,0 +1,7 @@
+{
+ "wheel_vs_outer": [],
+ "interior_vs_shell": [],
+ "drive_vs_cabin_body": [],
+ "extra_cabin_vs_frame": [],
+ "extra_drive_vs_frame": []
+}

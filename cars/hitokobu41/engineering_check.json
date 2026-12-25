@@ -1,0 +1,442 @@
+{
+ "t": "2026-12-24T16:21:59.618+00:00",
+ "checkpoint": "041",
+ "ok": true,
+ "values": {
+  "total_kg": 2236.0,
+  "front_pct": 44.3,
+  "cg_x": -177.6,
+  "cg_y": 18.1,
+  "cg_z": 725.0,
+  "yaw_inertia_kgm2": 2697.6,
+  "wheelbase": 3100.0,
+  "track_front": 1740.0,
+  "track_rear": 1740.0,
+  "drive_min_z": 358.0,
+  "belly_z": 338.0,
+  "belly_part": "Chassis_skid_front",
+  "length": 4683.8,
+  "width": 2132.0,
+  "height": 1744.0
+ },
+ "masses": [
+  {
+   "item": "機関と補機（直4ターボ）",
+   "kg": 175,
+   "x": -1155,
+   "y": 114,
+   "z": 733
+  },
+  {
+   "item": "排気管と消音器",
+   "kg": 22,
+   "x": -1789,
+   "y": 476,
+   "z": 1002
+  },
+  {
+   "item": "吸気の箱と導管",
+   "kg": 8,
+   "x": -1092,
+   "y": -308,
+   "z": 1089
+  },
+  {
+   "item": "6段変速機",
+   "kg": 68,
+   "x": -654,
+   "y": 70,
+   "z": 566
+  },
+  {
+   "item": "中央の差動装置",
+   "kg": 42,
+   "x": -371,
+   "y": -21,
+   "z": 502
+  },
+  {
+   "item": "推進軸と継手",
+   "kg": 24,
+   "x": 20,
+   "y": -110,
+   "z": 464
+  },
+  {
+   "item": "前の差動装置",
+   "kg": 40,
+   "x": 1559,
+   "y": -9,
+   "z": 470
+  },
+  {
+   "item": "後ろの差動装置",
+   "kg": 40,
+   "x": -1553,
+   "y": -15,
+   "z": 470
+  },
+  {
+   "item": "駆動軸4本",
+   "kg": 40,
+   "x": 0,
+   "y": 0,
+   "z": 470
+  },
+  {
+   "item": "前の足回り",
+   "kg": 110,
+   "x": 1547,
+   "y": 1,
+   "z": 595
+  },
+  {
+   "item": "後ろの足回り",
+   "kg": 105,
+   "x": -1551,
+   "y": 0,
+   "z": 595
+  },
+  {
+   "item": "前輪2つ",
+   "kg": 124,
+   "x": 1550,
+   "y": 0,
+   "z": 470
+  },
+  {
+   "item": "後輪2つ",
+   "kg": 124,
+   "x": -1550,
+   "y": 0,
+   "z": 470
+  },
+  {
+   "item": "操舵装置",
+   "kg": 14,
+   "x": 1789,
+   "y": 49,
+   "z": 520
+  },
+  {
+   "item": "水冷器と冷却水",
+   "kg": 38,
+   "x": -1674,
+   "y": 4,
+   "z": 989
+  },
+  {
+   "item": "燃料タンクの殻",
+   "kg": 30,
+   "x": -601,
+   "y": 53,
+   "z": 774
+  },
+  {
+   "item": "燃料",
+   "kg": 207,
+   "x": -590,
+   "y": 0,
+   "z": 690
+  },
+  {
+   "item": "水と水タンク",
+   "kg": 22,
+   "x": -746,
+   "y": -737,
+   "z": 657
+  },
+  {
+   "item": "工具とジャッキ",
+   "kg": 45,
+   "x": -656,
+   "y": 577,
+   "z": 659
+  },
+  {
+   "item": "蓄電池",
+   "kg": 22,
+   "x": 1900,
+   "y": 0,
+   "z": 531
+  },
+  {
+   "item": "骨格の前部",
+   "kg": 60,
+   "x": 1537,
+   "y": 0,
+   "z": 640
+  },
+  {
+   "item": "床と中央の骨格",
+   "kg": 130,
+   "x": 155,
+   "y": 0,
+   "z": 661
+  },
+  {
+   "item": "骨格の後部",
+   "kg": 70,
+   "x": -1422,
+   "y": 1,
+   "z": 650
+  },
+  {
+   "item": "下の保護板",
+   "kg": 35,
+   "x": -36,
+   "y": 0,
+   "z": 380
+  },
+  {
+   "item": "ロールケージ",
+   "kg": 70,
+   "x": 12,
+   "y": -5,
+   "z": 1122
+  },
+  {
+   "item": "鼻とふた・前の泥よけ",
+   "kg": 45,
+   "x": 1593,
+   "y": 0,
+   "z": 918
+  },
+  {
+   "item": "客室の外板とドア",
+   "kg": 55,
+   "x": -46,
+   "y": 4,
+   "z": 996
+  },
+  {
+   "item": "後ろの外板",
+   "kg": 55,
+   "x": -1350,
+   "y": -2,
+   "z": 1228
+  },
+  {
+   "item": "窓",
+   "kg": 30,
+   "x": 423,
+   "y": 1,
+   "z": 1391
+  },
+  {
+   "item": "予備タイヤ（鼻）",
+   "kg": 55,
+   "x": 1597,
+   "y": 0,
+   "z": 842
+  },
+  {
+   "item": "予備タイヤ（コブ）",
+   "kg": 55,
+   "x": -906,
+   "y": 0,
+   "z": 1267
+  },
+  {
+   "item": "座席とハーネス",
+   "kg": 30,
+   "x": -57,
+   "y": 0,
+   "z": 822
+  },
+  {
+   "item": "運転者",
+   "kg": 80,
+   "x": 10,
+   "y": 380,
+   "z": 860
+  },
+  {
+   "item": "助手",
+   "kg": 80,
+   "x": 10,
+   "y": -380,
+   "z": 860
+  },
+  {
+   "item": "計器と操作系",
+   "kg": 40,
+   "x": 662,
+   "y": 20,
+   "z": 923
+  },
+  {
+   "item": "消火器",
+   "kg": 8,
+   "x": -152,
+   "y": 0,
+   "z": 737
+  },
+  {
+   "item": "灯火と空力部品",
+   "kg": 18,
+   "x": -15,
+   "y": -45,
+   "z": 1057
+  },
+  {
+   "item": "内張りと外の小物",
+   "kg": 20,
+   "x": 247,
+   "y": 2,
+   "z": 829
+  }
+ ],
+ "checks": [
+  {
+   "check": "動力の道",
+   "ok": true,
+   "text": "Engine_block → Engine_bellhousing → Gearbox_case → Transfer_case → Prop_joint_front_0 → Prop_front_1 → Prop_joint_front_1 → Prop_front_2 → Prop_joint_front_2 → Diff_front → Halfshaft_FL → Wheel_FL_Hub_bell（つなぎ目の最大のすき間 1.0 mm、終点 wheel_FL）"
+  },
+  {
+   "check": "動力の道",
+   "ok": true,
+   "text": "Engine_block → Engine_bellhousing → Gearbox_case → Transfer_case → Prop_joint_front_0 → Prop_front_1 → Prop_joint_front_1 → Prop_front_2 → Prop_joint_front_2 → Diff_front → Halfshaft_FR → Wheel_FR_Hub_bell（つなぎ目の最大のすき間 1.0 mm、終点 wheel_FR）"
+  },
+  {
+   "check": "動力の道",
+   "ok": true,
+   "text": "Engine_block → Engine_bellhousing → Gearbox_case → Transfer_case → Prop_joint_rear_0 → Prop_rear → Prop_joint_rear_1 → Diff_rear → Halfshaft_RL → Wheel_RL_Hub_bell（つなぎ目の最大のすき間 0.1 mm、終点 wheel_RL）"
+  },
+  {
+   "check": "動力の道",
+   "ok": true,
+   "text": "Engine_block → Engine_bellhousing → Gearbox_case → Transfer_case → Prop_joint_rear_0 → Prop_rear → Prop_joint_rear_1 → Diff_rear → Halfshaft_RR → Wheel_RR_Hub_bell（つなぎ目の最大のすき間 0.1 mm、終点 wheel_RR）"
+  },
+  {
+   "check": "駆動輪",
+   "ok": true,
+   "text": "宣言 ['FL', 'FR', 'RL', 'RR'] / 実際に届いた ['wheel_FL', 'wheel_FR', 'wheel_RL', 'wheel_RR']"
+  },
+  {
+   "check": "動力部品の分類",
+   "ok": true,
+   "text": "道の途中の部品は group を drive にする。違うもの: []"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Halfshaft_FL 0.0度（上限 12）"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Halfshaft_FR 0.0度（上限 12）"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Halfshaft_RL 0.0度（上限 12）"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Halfshaft_RR 0.0度（上限 12）"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Prop_front_1 0.2度（上限 5）"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Prop_front_2 0.4度（上限 5）"
+  },
+  {
+   "check": "軸の角度",
+   "ok": true,
+   "text": "Prop_rear 0.6度（上限 5）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "総重量: total_kg=2236.0（目標 2050〜2300）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "前の重さの割合: front_pct=44.3（目標 43〜47）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "重心の高さ: cg_z=725.0（目標 〜800）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "ヨー慣性: yaw_inertia_kgm2=2697.6（目標 〜3700）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "駆動部品の地上高: drive_min_z=358.0（目標 330〜）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "腹下の地上高: belly_z=338.0（目標 330〜）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "ホイールベース: wheelbase=3100.0（目標 3050〜3150）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "前トレッド: track_front=1740.0（目標 1700〜1790）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "後ろトレッド: track_rear=1740.0（目標 1700〜1790）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "全長: length=4683.8（目標 〜4900）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "全幅: width=2132.0（目標 〜2150）"
+  },
+  {
+   "check": "目標",
+   "ok": true,
+   "text": "全高: height=1744.0（目標 〜1750）"
+  },
+  {
+   "check": "車輪の逃げ",
+   "ok": true,
+   "text": "FL 当たる部品 0: なし"
+  },
+  {
+   "check": "車輪の逃げ",
+   "ok": true,
+   "text": "FR 当たる部品 0: なし"
+  },
+  {
+   "check": "車輪の逃げ",
+   "ok": true,
+   "text": "RL 当たる部品 0: なし"
+  },
+  {
+   "check": "車輪の逃げ",
+   "ok": true,
+   "text": "RR 当たる部品 0: なし"
+  },
+  {
+   "check": "同じ場所の重複",
+   "ok": true,
+   "text": "なし"
+  }
+ ]
+}

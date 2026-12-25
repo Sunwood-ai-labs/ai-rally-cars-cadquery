@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.glb binary
+*.npz binary
+*.webp binary
+*.woff2 binary
+*.ttf binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+docs/vendor/* linguist-vendored

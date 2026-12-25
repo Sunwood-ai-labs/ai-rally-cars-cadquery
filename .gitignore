@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+# 作り直すと出るもの。完成品と途中の版はリリースにある
+cars/*/checkpoints/
+cars/*/review/
+cars/*/model.step
+cars/*/model.glb
+film/fr/
+film/seg/
+film/log/
+film/test/
+film/music/
+*.mp4
+!docs/media/*.mp4

@@ -1,0 +1,390 @@
+{
+ "driven_wheels": [
+  "FL",
+  "FR",
+  "RL",
+  "RR"
+ ],
+ "power_paths": [
+  [
+   "Engine_block",
+   "Engine_bellhousing",
+   "Gearbox_case",
+   "Transfer_case",
+   "Prop_joint_front_0",
+   "Prop_front_1",
+   "Prop_joint_front_1",
+   "Prop_front_2",
+   "Prop_joint_front_2",
+   "Diff_front",
+   "Halfshaft_FL",
+   "Wheel_FL_Hub_bell"
+  ],
+  [
+   "Engine_block",
+   "Engine_bellhousing",
+   "Gearbox_case",
+   "Transfer_case",
+   "Prop_joint_front_0",
+   "Prop_front_1",
+   "Prop_joint_front_1",
+   "Prop_front_2",
+   "Prop_joint_front_2",
+   "Diff_front",
+   "Halfshaft_FR",
+   "Wheel_FR_Hub_bell"
+  ],
+  [
+   "Engine_block",
+   "Engine_bellhousing",
+   "Gearbox_case",
+   "Transfer_case",
+   "Prop_joint_rear_0",
+   "Prop_rear",
+   "Prop_joint_rear_1",
+   "Diff_rear",
+   "Halfshaft_RL",
+   "Wheel_RL_Hub_bell"
+  ],
+  [
+   "Engine_block",
+   "Engine_bellhousing",
+   "Gearbox_case",
+   "Transfer_case",
+   "Prop_joint_rear_0",
+   "Prop_rear",
+   "Prop_joint_rear_1",
+   "Diff_rear",
+   "Halfshaft_RR",
+   "Wheel_RR_Hub_bell"
+  ]
+ ],
+ "half_shafts": [
+  "Halfshaft_FL",
+  "Halfshaft_FR",
+  "Halfshaft_RL",
+  "Halfshaft_RR"
+ ],
+ "prop_shafts": [
+  "Prop_front_1",
+  "Prop_front_2",
+  "Prop_rear"
+ ],
+ "max_half_shaft_deg": 12,
+ "max_prop_shaft_deg": 5,
+ "mass": [
+  {
+   "item": "機関と補機（直4ターボ）",
+   "parts": "Engine_(?!exhaust_pipe|muffler|tailpipe|air_filter|duct).*",
+   "kg": 175,
+   "basis": "2.5L直4ターボ単体約150 kg＋補機"
+  },
+  {
+   "item": "排気管と消音器",
+   "parts": "Engine_(exhaust_pipe|muffler|tailpipe).*",
+   "kg": 22,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "吸気の箱と導管",
+   "parts": "Engine_(air_filter|duct).*",
+   "kg": 8,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "6段変速機",
+   "parts": "Gearbox_.*",
+   "kg": 68,
+   "basis": "横並びでない6段シーケンシャルの実勢値の目安"
+  },
+  {
+   "item": "中央の差動装置",
+   "parts": "Transfer_.*",
+   "kg": 42,
+   "basis": "遊星式の中央差動と減速の箱"
+  },
+  {
+   "item": "推進軸と継手",
+   "parts": "Prop_.*",
+   "kg": 24,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "前の差動装置",
+   "parts": "Diff_front.*",
+   "kg": 40,
+   "basis": "板式差動制限つきの最終減速機"
+  },
+  {
+   "item": "後ろの差動装置",
+   "parts": "Diff_rear.*",
+   "kg": 40,
+   "basis": "前と同じ部品"
+  },
+  {
+   "item": "駆動軸4本",
+   "parts": "Halfshaft_.*",
+   "kg": 40,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "前の足回り",
+   "parts": "Susp_F.*",
+   "kg": 110,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "後ろの足回り",
+   "parts": "Susp_R.*",
+   "kg": 105,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "前輪2つ",
+   "parts": "Wheel_F.*",
+   "kg": 124,
+   "basis": "37インチ級のタイヤ・ホイール・ブレーキで1輪62 kg"
+  },
+  {
+   "item": "後輪2つ",
+   "parts": "Wheel_R.*",
+   "kg": 124,
+   "basis": "前と同じ"
+  },
+  {
+   "item": "操舵装置",
+   "parts": "Rack_.*",
+   "kg": 14,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "水冷器と冷却水",
+   "parts": "Cool_.*",
+   "kg": 38,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "燃料タンクの殻",
+   "parts": "Tank_fuel.*",
+   "kg": 30,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "燃料",
+   "pos": [
+    -590,
+    0,
+    690
+   ],
+   "kg": 207,
+   "basis": "280 L × 0.74 kg/L"
+  },
+  {
+   "item": "水と水タンク",
+   "parts": "Tank_water.*",
+   "kg": 22,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "工具とジャッキ",
+   "parts": "Tool_.*",
+   "kg": 45,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "蓄電池",
+   "parts": "Battery.*",
+   "kg": 22,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "骨格の前部",
+   "parts": "Chassis_front.*",
+   "kg": 60,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "床と中央の骨格",
+   "parts": "Chassis_mid.*",
+   "kg": 130,
+   "basis": "鋼管骨格と床板の見積もり"
+  },
+  {
+   "item": "骨格の後部",
+   "parts": "Chassis_rear.*",
+   "kg": 70,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "下の保護板",
+   "parts": "Chassis_skid.*",
+   "kg": 35,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "ロールケージ",
+   "parts": "Cage_.*",
+   "kg": 70,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "鼻とふた・前の泥よけ",
+   "parts": "(Body_nose|Body_front|Hood_|Fender_F).*",
+   "kg": 45,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "客室の外板とドア",
+   "parts": "(Body_cab|Body_roof|Door_panel).*",
+   "kg": 55,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "後ろの外板",
+   "parts": "(Body_rear|Trunk_|Fender_R).*",
+   "kg": 55,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "窓",
+   "parts": "Glass_.*",
+   "kg": 30,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "予備タイヤ（鼻）",
+   "parts": "Spare_nose_.*",
+   "kg": 55,
+   "basis": "予備の車輪1本"
+  },
+  {
+   "item": "予備タイヤ（コブ）",
+   "parts": "Spare_hump_.*",
+   "kg": 55,
+   "basis": "予備の車輪1本"
+  },
+  {
+   "item": "座席とハーネス",
+   "parts": "(Seat_|Harness_).*",
+   "kg": 30,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "運転者",
+   "pos": [
+    10,
+    380,
+    860
+   ],
+   "kg": 80,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "助手",
+   "pos": [
+    10,
+    -380,
+    860
+   ],
+   "kg": 80,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "計器と操作系",
+   "parts": "(Dash_|Meter_|Display_|Steering_|Pedal_|Shifter_|Handbrake_|Switch_|Vent_|Codriver_).*",
+   "kg": 40,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "消火器",
+   "parts": "Extinguisher_.*",
+   "kg": 8,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "灯火と空力部品",
+   "parts": "(Light_|Aero_).*",
+   "kg": 18,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  },
+  {
+   "item": "内張りと外の小物",
+   "parts": "(Trim_|Mirror_|Door_trim|Door_hinge|Livery_).*",
+   "kg": 20,
+   "basis": "部品の見積もり（engineering.py の重さの表）"
+  }
+ ],
+ "targets": [
+  {
+   "name": "総重量",
+   "key": "total_kg",
+   "min": 2050,
+   "max": 2300
+  },
+  {
+   "name": "前の重さの割合",
+   "key": "front_pct",
+   "min": 43,
+   "max": 47
+  },
+  {
+   "name": "重心の高さ",
+   "key": "cg_z",
+   "max": 800
+  },
+  {
+   "name": "ヨー慣性",
+   "key": "yaw_inertia_kgm2",
+   "max": 3700
+  },
+  {
+   "name": "駆動部品の地上高",
+   "key": "drive_min_z",
+   "min": 330
+  },
+  {
+   "name": "腹下の地上高",
+   "key": "belly_z",
+   "min": 330
+  },
+  {
+   "name": "ホイールベース",
+   "key": "wheelbase",
+   "min": 3050,
+   "max": 3150
+  },
+  {
+   "name": "前トレッド",
+   "key": "track_front",
+   "min": 1700,
+   "max": 1790
+  },
+  {
+   "name": "後ろトレッド",
+   "key": "track_rear",
+   "min": 1700,
+   "max": 1790
+  },
+  {
+   "name": "全長",
+   "key": "length",
+   "max": 4900
+  },
+  {
+   "name": "全幅",
+   "key": "width",
+   "max": 2150
+  },
+  {
+   "name": "全高",
+   "key": "height",
+   "max": 1750
+  }
+ ],
+ "wheel_motion": {
+  "steer_deg_front": 30,
+  "steer_deg_rear": 0,
+  "bump_mm": 150,
+  "droop_mm": 150
+ }
+}

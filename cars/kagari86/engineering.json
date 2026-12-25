@@ -1,0 +1,398 @@
+{
+ "driven_wheels": [
+  "RL",
+  "RR"
+ ],
+ "power_paths": [
+  [
+   "Engine_block",
+   "Clutch_housing",
+   "Prop_joint_front",
+   "Prop_shaft_front",
+   "Prop_center_bearing",
+   "Prop_joint_center",
+   "Prop_shaft_rear",
+   "Prop_joint_rear",
+   "Transaxle_gearbox",
+   "Transaxle_final_drive",
+   "Halfshaft_inner_joint_L",
+   "Halfshaft_L",
+   "Halfshaft_outer_joint_L",
+   "Wheel_hub_RL"
+  ],
+  [
+   "Engine_block",
+   "Clutch_housing",
+   "Prop_joint_front",
+   "Prop_shaft_front",
+   "Prop_center_bearing",
+   "Prop_joint_center",
+   "Prop_shaft_rear",
+   "Prop_joint_rear",
+   "Transaxle_gearbox",
+   "Transaxle_final_drive",
+   "Halfshaft_inner_joint_R",
+   "Halfshaft_R",
+   "Halfshaft_outer_joint_R",
+   "Wheel_hub_RR"
+  ]
+ ],
+ "half_shafts": [
+  "Halfshaft_L",
+  "Halfshaft_R"
+ ],
+ "prop_shafts": [
+  "Prop_shaft_front",
+  "Prop_shaft_rear"
+ ],
+ "max_half_shaft_deg": 12,
+ "max_prop_shaft_deg": 5,
+ "mass": [
+  {
+   "item": "機関の本体",
+   "parts": "Engine_(block|oil_pan|head|cam_cover|timing_cover|coil_packs|pulleys|belt)",
+   "kg": 92,
+   "basis": "2.4 L 直4、アルミ鋳物、乾式油だめ"
+  },
+  {
+   "item": "機関の補機と吸気",
+   "parts": "Engine_(alternator|starter|scavenge_pump|oil_filter|intake_runners|throttle_bodies|injectors|fuel_rail|airbox|airbox_band|intake_snorkel)",
+   "kg": 24,
+   "basis": "発電機5、始動機4、油ポンプ4、絞り弁と吸気箱7、ほか4"
+  },
+  {
+   "item": "油だめと油",
+   "parts": "Engine_dry_sump_tank|Oil_lines",
+   "kg": 9,
+   "basis": "油7 L と薄板の容器"
+  },
+  {
+   "item": "クラッチと覆い",
+   "parts": "Clutch_housing",
+   "kg": 13,
+   "basis": "小径の多板とはずみ車を含む"
+  },
+  {
+   "item": "推進軸",
+   "parts": "Prop_.*",
+   "kg": 13,
+   "basis": "60×54 mm の鋼管2本、継手3個、中央軸受け"
+  },
+  {
+   "item": "変速機と差動",
+   "parts": "Transaxle_(gearbox|shift_tower|final_drive|rear_cover)",
+   "kg": 68,
+   "basis": "5段、摩擦板式の差動制限、油を含む"
+  },
+  {
+   "item": "後ろの駆動軸",
+   "parts": "Halfshaft_.*",
+   "kg": 12,
+   "basis": "中実軸28 mmと等速継手"
+  },
+  {
+   "item": "排気",
+   "parts": "Exhaust_.*",
+   "kg": 20,
+   "basis": "薄肉の鋼管と消音器"
+  },
+  {
+   "item": "冷却",
+   "parts": "Radiator_.*|Coolant_hoses|Loom_engine",
+   "kg": 18,
+   "basis": "水6 Lを含む"
+  },
+  {
+   "item": "蓄電池",
+   "parts": "Battery.*",
+   "kg": 14,
+   "basis": "競技用の小型"
+  },
+  {
+   "item": "外板 前",
+   "parts": "Hood_side|Hood_night_band|Hood_heat_.*|Hood_pins|Fender_front_.*|Body_nose|Cowl|Body_skirt_front|Grille_.*|Fender_vent_.*|Fender_sight_line_.*",
+   "kg": 38,
+   "basis": "樹脂複合材の外板、厚さは強度部を除き約2 mm"
+  },
+  {
+   "item": "外板 後ろ",
+   "parts": "Body_quarter_.*|Body_tail_panel|Body_skirt_rear|Gate_lower|Gate_frame|Gate_glass|Tail_recess_.*|Tail_lower_.*|Tail_vent_louvres|Flare_rear_.*",
+   "kg": 34,
+   "basis": "同上、後ろの扉とガラスを含む"
+  },
+  {
+   "item": "屋根・柱・ガラス",
+   "parts": "Roof_skin|Pillars|Windshield|Quarter_glass_.*|Headliner|Vent_roof_.*|Aero_roof_tail",
+   "kg": 38,
+   "basis": "合わせガラス0.95 m2で12、炭素繊維の屋根8、柱と窓枠11、樹脂窓3、内張りと換気口4"
+  },
+  {
+   "item": "ドア左",
+   "parts": "Door_(skin|trim|handle).*_L.*",
+   "kg": 17,
+   "basis": "外板と骨、内張り、蝶番"
+  },
+  {
+   "item": "ドア窓L",
+   "parts": "Door_(frame|glass)_L|Mirror_door_L_.*",
+   "kg": 5,
+   "basis": "樹脂窓、窓枠、鏡"
+  },
+  {
+   "item": "ドア右",
+   "parts": "Door_(skin|trim|handle).*_R.*",
+   "kg": 17,
+   "basis": "外板と骨、内張り、蝶番"
+  },
+  {
+   "item": "ドア窓R",
+   "parts": "Door_(frame|glass)_R|Mirror_door_R_.*",
+   "kg": 5,
+   "basis": "樹脂窓、窓枠、鏡"
+  },
+  {
+   "item": "床・隔壁・側梁",
+   "parts": "Floor_.*|Center_tunnel|Toe_board_.*|Sill_box_.*",
+   "kg": 53,
+   "basis": "鋼板1.0〜1.2 mm"
+  },
+  {
+   "item": "隔壁",
+   "parts": "Firewall.*|Rear_step_wall|Brake_reservoir.*",
+   "kg": 9,
+   "basis": "鋼板0.8 mm、約1.2 m2"
+  },
+  {
+   "item": "前の骨格",
+   "parts": "Front_(rail|crossmember|subframe).*|Damper_tower_front_.*|Damper_tower_brace",
+   "kg": 37,
+   "basis": "鋼管と鋼板"
+  },
+  {
+   "item": "機関の守り板",
+   "parts": "Skid_plate.*",
+   "kg": 8,
+   "basis": "アルミ5.5 mm、約0.55 m2と吊り金具"
+  },
+  {
+   "item": "前の車輪の部屋",
+   "parts": "Wheel_tub_front_.*",
+   "kg": 5,
+   "basis": "樹脂の薄板"
+  },
+  {
+   "item": "後ろの骨格・荷室床",
+   "parts": "Rear_(rail|subframe).*|Damper_tower_rear_.*",
+   "kg": 25,
+   "basis": "鋼管と鋼板"
+  },
+  {
+   "item": "荷室の床",
+   "parts": "Rear_deck",
+   "kg": 10,
+   "basis": "鋼板0.8 mm、約1.6 m2"
+  },
+  {
+   "item": "後ろの車輪の部屋",
+   "parts": "Wheel_tub_rear_.*",
+   "kg": 5,
+   "basis": "樹脂の薄板"
+  },
+  {
+   "item": "ロールケージ",
+   "parts": "Cage_.*",
+   "kg": 44,
+   "basis": "形から測った管の長さ27 mで41 kg（太い管40×2.5、細い管1.5 mm厚）、板3 kg"
+  },
+  {
+   "item": "座席2",
+   "parts": "Seat_.*",
+   "kg": 24,
+   "basis": "1脚12 kg"
+  },
+  {
+   "item": "ダッシュ・計器・電装",
+   "parts": "Dash_.*|Meter_.*|Display_.*|Switch_.*|Vent_(defrost|round)_.*|Codriver_(intercom|map_light).*",
+   "kg": 17,
+   "basis": "配線を含む"
+  },
+  {
+   "item": "制御箱・配電箱",
+   "parts": "Ecu_box|Fuse_box",
+   "kg": 7,
+   "basis": "座席の後ろの床。蓄電池の隣"
+  },
+  {
+   "item": "操作系",
+   "parts": "Steering_(rim|top_mark|spokes|hub|hub_ring|column|column_shroud|wheel_.*|stalk_dip|intermediate_shaft)|Pedal_.*|Shifter_.*|Handbrake_.*",
+   "kg": 15,
+   "basis": "主な金具"
+  },
+  {
+   "item": "安全装備・足置き",
+   "parts": "Extinguisher_.*|Harness_.*|Codriver_(footrest|map_board|board_arm|notebook).*",
+   "kg": 13,
+   "basis": "消火器6、ベルト4、ほか"
+  },
+  {
+   "item": "スペア・工具・ジャッキ",
+   "parts": "Spare_.*|Tool_roll.*|Jack",
+   "kg": 26,
+   "basis": "車輪19、工具とジャッキ7"
+  },
+  {
+   "item": "燃料タンク",
+   "parts": "Fuel_cell.*|Fuel_lines",
+   "kg": 9,
+   "basis": "安全タンクと容器"
+  },
+  {
+   "item": "灯り籠・灯火",
+   "parts": "Lamp_(main|basket|brow|corner).*",
+   "kg": 11,
+   "basis": "前の大型灯4つを含む"
+  },
+  {
+   "item": "尾灯",
+   "parts": "Lamp_tail_.*",
+   "kg": 2,
+   "basis": "4灯"
+  },
+  {
+   "item": "空力",
+   "parts": "Aero_(front|splitter|side|diffuser|tail).*|Body_skirt_floor|Flare_front_.*",
+   "kg": 14,
+   "basis": "薄い樹脂板と床下の板"
+  },
+  {
+   "item": "操舵ラック",
+   "parts": "Steering_rack",
+   "kg": 8,
+   "basis": "助力なし、油圧なし"
+  },
+  {
+   "item": "燃料",
+   "pos": [
+    -1017,
+    0,
+    542
+   ],
+   "kg": 30,
+   "basis": "40 L×0.74 kg/L。位置は Fuel_cell の中央、油面の重心"
+  },
+  {
+   "item": "運転者",
+   "pos": [
+    -520,
+    -360,
+    555
+   ],
+   "kg": 80,
+   "basis": "装備込み。座面の沈み込みから約245 mm上"
+  },
+  {
+   "item": "コドライバー",
+   "pos": [
+    -520,
+    360,
+    535
+   ],
+   "kg": 80,
+   "basis": "装備込み。前を見る必要がないので座席を20 mm低くした"
+  },
+  {
+   "item": "前左輪",
+   "parts": "(Tyre|Rim|Rim_lip|Center_nut|Wheel_hub)_FL",
+   "kg": 19,
+   "basis": "16インチ鍛造輪8.5、タイヤ9、ハブ1.5"
+  },
+  {
+   "item": "前左の足回り・制動",
+   "parts": "(Lower_arm|Upper_arm|Upright|Damper|Coil_spring|Tie_rod|Toe_link|Brake_disc|Brake_hat|Brake_caliper)_front_L",
+   "kg": 28,
+   "basis": "腕6、軸受け部7、ばね・ダンパー6、制動9"
+  },
+  {
+   "item": "前右輪",
+   "parts": "(Tyre|Rim|Rim_lip|Center_nut|Wheel_hub)_FR",
+   "kg": 19,
+   "basis": "16インチ鍛造輪8.5、タイヤ9、ハブ1.5"
+  },
+  {
+   "item": "前右の足回り・制動",
+   "parts": "(Lower_arm|Upper_arm|Upright|Damper|Coil_spring|Tie_rod|Toe_link|Brake_disc|Brake_hat|Brake_caliper)_front_R",
+   "kg": 28,
+   "basis": "腕6、軸受け部7、ばね・ダンパー6、制動9"
+  },
+  {
+   "item": "後左輪",
+   "parts": "(Tyre|Rim|Rim_lip|Center_nut|Wheel_hub)_RL",
+   "kg": 19,
+   "basis": "16インチ鍛造輪8.5、タイヤ9、ハブ1.5"
+  },
+  {
+   "item": "後左の足回り・制動",
+   "parts": "(Lower_arm|Upper_arm|Upright|Damper|Coil_spring|Tie_rod|Toe_link|Brake_disc|Brake_hat|Brake_caliper)_rear_L",
+   "kg": 28,
+   "basis": "腕6、軸受け部7、ばね・ダンパー6、制動9"
+  },
+  {
+   "item": "後右輪",
+   "parts": "(Tyre|Rim|Rim_lip|Center_nut|Wheel_hub)_RR",
+   "kg": 19,
+   "basis": "16インチ鍛造輪8.5、タイヤ9、ハブ1.5"
+  },
+  {
+   "item": "後右の足回り・制動",
+   "parts": "(Lower_arm|Upper_arm|Upright|Damper|Coil_spring|Tie_rod|Toe_link|Brake_disc|Brake_hat|Brake_caliper)_rear_R",
+   "kg": 28,
+   "basis": "腕6、軸受け部7、ばね・ダンパー6、制動9"
+  }
+ ],
+ "targets": [
+  {
+   "name": "総重量",
+   "key": "total_kg",
+   "max": 1180
+  },
+  {
+   "name": "前の重さの割合",
+   "key": "front_pct",
+   "min": 44,
+   "max": 48
+  },
+  {
+   "name": "重心の高さ",
+   "key": "cg_z",
+   "max": 500
+  },
+  {
+   "name": "ヨー慣性",
+   "key": "yaw_inertia_kgm2",
+   "min": 1205,
+   "max": 1380
+  },
+  {
+   "name": "動力部品の地上高",
+   "key": "drive_min_z",
+   "min": 150
+  },
+  {
+   "name": "車体の地上高",
+   "key": "belly_z",
+   "min": 150
+  },
+  {
+   "name": "ホイールベース",
+   "key": "wheelbase",
+   "min": 2595,
+   "max": 2605
+  }
+ ],
+ "wheel_motion": {
+  "steer_deg_front": 42,
+  "steer_deg_rear": 0,
+  "bump_mm": 90,
+  "droop_mm": 90
+ }
+}

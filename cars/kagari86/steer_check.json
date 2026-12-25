@@ -1,0 +1,134 @@
+{
+ "axis": {
+  "L": [
+   [
+    1300.0,
+    648.0,
+    212.0
+   ],
+   [
+    1300.0,
+    634.0,
+    452.0
+   ]
+  ],
+  "R": [
+   [
+    1300.0,
+    -648.0,
+    212.0
+   ],
+   [
+    1300.0,
+    -634.0,
+    452.0
+   ]
+  ]
+ },
+ "cases": [
+  [
+   -42,
+   0
+  ],
+  [
+   -20,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   20,
+   0
+  ],
+  [
+   42,
+   0
+  ],
+  [
+   -42,
+   54
+  ],
+  [
+   42,
+   54
+  ],
+  [
+   0,
+   90
+  ],
+  [
+   -42,
+   -90
+  ],
+  [
+   42,
+   -90
+  ]
+ ],
+ "parts": {
+  "L": [
+   "Wheel_tub_front_L",
+   "Front_rail_L",
+   "Damper_tower_front_L",
+   "Damper_tower_brace",
+   "Loom_engine",
+   "Lower_arm_front_L",
+   "Upper_arm_front_L",
+   "Damper_front_L",
+   "Coil_spring_front_L",
+   "Antiroll_bar_front",
+   "Aero_mudflap_front_L",
+   "Flare_front_L",
+   "Fender_sight_line_L",
+   "Hood_side",
+   "Body_skirt_front",
+   "Body_skirt_floor",
+   "Body_nose",
+   "Fender_front_L"
+  ],
+  "R": [
+   "Wheel_tub_front_R",
+   "Front_rail_R",
+   "Damper_tower_front_R",
+   "Damper_tower_brace",
+   "Oil_lines",
+   "Lower_arm_front_R",
+   "Upper_arm_front_R",
+   "Damper_front_R",
+   "Coil_spring_front_R",
+   "Antiroll_bar_front",
+   "Steering_intermediate_shaft",
+   "Aero_mudflap_front_R",
+   "Flare_front_R",
+   "Fender_sight_line_R",
+   "Hood_side",
+   "Body_skirt_front",
+   "Body_skirt_floor",
+   "Body_nose",
+   "Fender_front_R"
+  ]
+ },
+ "hits": [],
+ "tyre_to_upper_arm_mm": {
+  "L": {
+   "-42": 19.0,
+   "-20": 81.4,
+   "0": 81.7,
+   "20": 81.7,
+   "42": 56.0
+  },
+  "R": {
+   "-42": 56.0,
+   "-20": 81.7,
+   "0": 81.7,
+   "20": 81.4,
+   "42": 19.0
+  }
+ },
+ "control_mm3": {
+  "L": 35292,
+  "R": 35292
+ }
+}

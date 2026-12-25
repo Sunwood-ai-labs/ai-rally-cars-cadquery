@@ -1,0 +1,466 @@
+{
+ "driven_wheels": [
+  "FL",
+  "FR",
+  "RL",
+  "RR"
+ ],
+ "power_paths": [
+  [
+   "Engine_block",
+   "Clutch_housing",
+   "Gearbox_housing",
+   "Front_diff_housing",
+   "Driveshaft_FL",
+   "Brake_disc_FL"
+  ],
+  [
+   "Engine_block",
+   "Clutch_housing",
+   "Gearbox_housing",
+   "Driveshaft_FR",
+   "Brake_disc_FR"
+  ],
+  [
+   "Engine_block",
+   "Clutch_housing",
+   "Gearbox_housing",
+   "Transfer_housing",
+   "Transfer_output",
+   "Propshaft_front",
+   "Propshaft_bearing",
+   "Propshaft_rear",
+   "Rear_diff",
+   "Rear_diff_extension",
+   "Driveshaft_RL",
+   "Brake_disc_RL"
+  ],
+  [
+   "Engine_block",
+   "Clutch_housing",
+   "Gearbox_housing",
+   "Transfer_housing",
+   "Transfer_output",
+   "Propshaft_front",
+   "Propshaft_bearing",
+   "Propshaft_rear",
+   "Rear_diff",
+   "Driveshaft_RR",
+   "Brake_disc_RR"
+  ]
+ ],
+ "half_shafts": [
+  "Driveshaft_FL",
+  "Driveshaft_FR",
+  "Driveshaft_RL",
+  "Driveshaft_RR"
+ ],
+ "prop_shafts": [
+  "Propshaft_front",
+  "Propshaft_rear"
+ ],
+ "max_half_shaft_deg": 12,
+ "max_prop_shaft_deg": 5,
+ "wheel_motion": {
+  "steer_deg_front": 37,
+  "steer_deg_rear": 0,
+  "bump_mm": 90,
+  "droop_mm": 90
+ },
+ "mass": [
+  {
+   "item": "機関本体",
+   "parts": "Engine_(block|sump|head|camcover|coil_.*)",
+   "kg": 128,
+   "basis": "2.0 L 直4（ブロック・ヘッド・カムカバー・点火コイル・油底壳）。同クラスの乾燥重量 120〜135 kg"
+  },
+  {
+   "item": "タービンとマニホールド",
+   "parts": "Engine_(exhaust_manifold|turbo|downpipe)",
+   "kg": 22,
+   "basis": "ターボ 9、鋳鉄のマニホールド 8、ダウンパイプ 5"
+  },
+  {
+   "item": "吸気とインタークーラー",
+   "parts": "(Engine_(plenum|throttle|fuelrail|thermostat)|Intercooler.*|Charge_pipe.*|Airbox.*|Intake_(duct|hose))",
+   "kg": 22,
+   "basis": "インタークーラー 9、プレナムとスロットル 5、エアボックス・ダクト・ホース 5、チャージパイプ 3"
+  },
+  {
+   "item": "補機",
+   "parts": "Engine_(waterpump|ps_pump|ps_reservoir|alternator|belt|crank_pulley|timing_cover)",
+   "kg": 26,
+   "basis": "発電機 7、ポンプ2個 9、プーリー・ベルト・タイミングカバー・リザーバ 10"
+  },
+  {
+   "item": "ラジエター・ファン・冷却液",
+   "parts": "(Radiator.*|Fan.*|Hose_.*|Coolant_overflow)",
+   "kg": 26,
+   "basis": "ラジエター 8、ファンとシュラウド 4、冷却液 9、ホースとタンク 5"
+  },
+  {
+   "item": "変速機",
+   "parts": "(Clutch_housing|Gearbox_.*)",
+   "kg": 52,
+   "basis": "6速とクラッチ・油 50、シフト機構 2"
+  },
+  {
+   "item": "分配装置",
+   "parts": "(Transfer_.*|Center_diff|Viscous_coupling)",
+   "kg": 30,
+   "basis": "中央デフ・ビスカスカップリング・ハウジング・油"
+  },
+  {
+   "item": "前デフ",
+   "parts": "Front_diff_housing",
+   "kg": 20,
+   "basis": "リングギアとハウジング"
+  },
+  {
+   "item": "推進軸と中央支承",
+   "parts": "Propshaft_.*",
+   "kg": 16,
+   "basis": "鋼管2本 7+7、中央支承 2"
+  },
+  {
+   "item": "後デフと貫通筒",
+   "parts": "Rear_diff(_extension)?",
+   "kg": 34,
+   "basis": "デフ 28、貫通筒 6"
+  },
+  {
+   "item": "駆動軸",
+   "parts": "Driveshaft_.*",
+   "kg": 26,
+   "basis": "4本（長さで 8/6/6/6）"
+  },
+  {
+   "item": "排気",
+   "parts": "Exhaust_.*",
+   "kg": 24,
+   "basis": "管 10、触媒 6、マフラーとテール 8"
+  },
+  {
+   "item": "燃料44 Lとセル",
+   "parts": "Fuel_cell|Fuel_cap_plate|Fuel_pump|Fuel_filler_neck|Fuel_line",
+   "kg": 47,
+   "basis": "44 L = 33 kg、セルとポンプ 14"
+  },
+  {
+   "item": "バッテリー",
+   "parts": "Battery",
+   "kg": 15,
+   "basis": "軽量のバッテリー"
+  },
+  {
+   "item": "ECU・ヒューズ",
+   "parts": "(Ecu|Fusebox|Electronics_tray|Harness_engine)",
+   "kg": 10,
+   "basis": "ECU 2、ヒューズボックス 3、台と配線 5"
+  },
+  {
+   "item": "運転者",
+   "pos": [
+    -20,
+    370,
+    774
+   ],
+   "kg": 80,
+   "basis": "ヘルメットと服込み"
+  },
+  {
+   "item": "コドライバー",
+   "pos": [
+    -20,
+    -370,
+    774
+   ],
+   "kg": 80,
+   "basis": "ヘルメットと服込み"
+  },
+  {
+   "item": "シート2脚",
+   "parts": "Seat.*",
+   "kg": 28,
+   "basis": "カーボンシェルのバケットシート 1脚 14（脚を含む）"
+  },
+  {
+   "item": "ハーネス",
+   "parts": "Harness[LR]_.*",
+   "kg": 4,
+   "basis": "4点ハーネス 1式 2（機関室の配線の束 Harness_engine は ECU・ヒューズの項で数える）"
+  },
+  {
+   "item": "ロールケージ",
+   "parts": "Cage_.*",
+   "kg": 37,
+   "basis": "外径44×肉厚1.5 mm の鋼管（1.57 kg/m）が約 20 m で 31 kg、ガセットと取り付け板 6"
+  },
+  {
+   "item": "ダッシュ・計器・画面",
+   "parts": "(Dash_.*|Meter_.*|Display_.*|Vent_(side|defrost)_.*)",
+   "kg": 22,
+   "basis": "本体 15、計器・画面・通風口 7"
+  },
+  {
+   "item": "操作系",
+   "parts": "(Steering_.*|Rack_clamp_.*|Pedal_.*|Shifter_.*|Shift_linkage|Shift_cable_.*|Handbrake_.*|Switch_.*|Dial_.*)",
+   "kg": 14.5,
+   "basis": "ステアリングとラック 8、ラックのブーツとクランプ 1、ペダル 2、レバー類・ケーブル・スイッチ 3.5"
+  },
+  {
+   "item": "コドライバー用品と消火器",
+   "parts": "(Codriver_.*|Extinguisher_.*)",
+   "kg": 9,
+   "basis": "消火器 6、インターカム・ノート・足置き 3"
+  },
+  {
+   "item": "ミラー",
+   "parts": "Mirror_.*",
+   "kg": 3,
+   "basis": "ルームミラーとドアミラー2個"
+  },
+  {
+   "item": "ドアの下（外板とインナー）2枚",
+   "parts": "(Door_(L|R)|Door_belt_trim_.*|Door_number_.*|Door_trim.*|Door_handle_.*)",
+   "kg": 50,
+   "basis": "外板・インナー・サイドインパクトビーム 21、内張りと肘掛け 4（1枚につき）"
+  },
+  {
+   "item": "ドアの窓のわく2枚",
+   "parts": "Door_frame_.*",
+   "kg": 10,
+   "basis": "窓のわくと内面の内張り 5（1枚につき）"
+  },
+  {
+   "item": "ガラス（ドア・クォーター・Bピラーの枠）",
+   "parts": "(Door_glass.*|Quarter_glass.*|Bpillar_trim_.*)",
+   "kg": 9,
+   "basis": "ドアのガラス 3、クォーターガラス 1、Bピラーの枠 0.5（1枚につき）"
+  },
+  {
+   "item": "ボンネット",
+   "parts": "(Hood|Livery_hood)",
+   "kg": 13,
+   "basis": "アルミのボンネット"
+  },
+  {
+   "item": "前フェンダー2枚",
+   "parts": "(Fender_.*|Hood_pin_.*)",
+   "kg": 9,
+   "basis": "アルミの脱着フェンダー 1枚 4"
+  },
+  {
+   "item": "ルーフとライトバー・スポイラー",
+   "parts": "(Roof_.*|Rear_headliner|Pod_roof|Pod_lamp.*|Wing_rear|Wing_endplate_.*)",
+   "kg": 18,
+   "basis": "アルミのルーフ 7、前後の内張り 6、ライトバーの箱とルーフ後端の風除け 5（ランプの本体は灯火の項で数える。ランプ4個で2 kgの所を箱込みで12 kgと見積もっていたのを直した）"
+  },
+  {
+   "item": "ウインドシールド",
+   "parts": "Windshield.*",
+   "kg": 10,
+   "basis": "薄型の合わせガラス"
+  },
+  {
+   "item": "テールゲートとリアガラス",
+   "parts": "(Tailgate|Livery_tail|Tailgate_trim|Tailgate_handle|Rear_glass.*)",
+   "kg": 27.5,
+   "basis": "鋼のテールゲート 19、ガラス 7、内張りと取っ手 1.5"
+  },
+  {
+   "item": "バンパー",
+   "parts": "Bumper_.*",
+   "kg": 28,
+   "basis": "前後 14ずつ（発泡体と梁）"
+  },
+  {
+   "item": "外板の下半分（ロッカー・下のクォーター・機関室の床）",
+   "parts": "Body_lower",
+   "kg": 100,
+   "basis": "外板の重さの3分の2は床・サイル・下部にある"
+  },
+  {
+   "item": "外板の上半分（ピラー・ウエスト・防火壁・仕切り壁）",
+   "parts": "(Body_upper|Body_edge_.*|Livery_(sill|streak)_.*|Fuel_cap)",
+   "kg": 50,
+   "basis": "ピラーとウエストの構造"
+  },
+  {
+   "item": "灯火",
+   "parts": "(Headlight.*|Fog_.*|Taillamp.*|Reverse_lamp.*|Plate_light.*|Brakelight)",
+   "kg": 9,
+   "basis": "前 4、ポッド 2、後ろ 3"
+  },
+  {
+   "item": "空力・泥よけ・下回りの護り",
+   "parts": "(Splitter.*|Mudflap.*|Arch_trim_.*|Diffuser|Snorkel.*)",
+   "kg": 16,
+   "basis": "スプリッター 4、マッドフラップ 4、アーチのふちの黒い縁 4本で 4（中空の樹脂成形）、スノーケルとディフューザー 4"
+  },
+  {
+   "item": "床・骨格",
+   "parts": "(Floor_pan|Tunnel_.*|Front_rail_.*|Arm_bracket_.*|Engine_mount_.*|Front_crossmember_.*|Rear_crossmember|Shock_tower_.*|Rear_diff_mount_.*|Load_floor|Spare_well|Battery_box|Tool_box|Skid_plate_.*)",
+   "kg": 114,
+   "basis": "床パン 32、フレームとタワー 34、荷室の床と箱 20、機械的な固定 10、アルミのスキッドプレート3枚 18"
+  },
+  {
+   "item": "内張りと小物",
+   "parts": "(Cabin_liner|Firewall_liner|Bulkhead_.*|Rear_liner|Vent_cowl|Grille.*|Intake_frame|Hood_vent.*|Wiper_.*|Plate_rear|Tow_hook.*|Aperture_seal_.*)",
+   "kg": 17.5,
+   "basis": "内張り 10、ドア開口のふちのシール 1、グリルとベンチレーション 3、ワイパー3本・プレート・フック 3.5"
+  },
+  {
+   "item": "スペアタイヤとリム",
+   "parts": "Spare_tyre|Spare_rim|Spare_cap",
+   "kg": 25,
+   "basis": "タイヤとリムは四隅と同じもの"
+  },
+  {
+   "item": "タイヤ・ホイール4個",
+   "parts": "(Tyre_.*|Rim_.*)",
+   "kg": 88,
+   "basis": "1個 22"
+  },
+  {
+   "item": "ブレーキ",
+   "parts": "(Brake_(disc|caliper).*|Caliper_bracket_.*)",
+   "kg": 35,
+   "basis": "ディスクとキャリパー 1輪 8、キャリパーのブラケット 4個で 3"
+  },
+  {
+   "item": "サスペンションのロアアーム",
+   "parts": "Lower_arm_.*",
+   "kg": 24,
+   "basis": "鍛造のAアーム 1本 6"
+  },
+  {
+   "item": "アップライト",
+   "parts": "Upright_.*",
+   "kg": 40,
+   "basis": "背の高いナックルとハブ 1隅 10"
+  },
+  {
+   "item": "コイルオーバー",
+   "parts": "(Damper|Spring|Spring_seats)_.*",
+   "kg": 36,
+   "basis": "ダンパーとばね 1本 9"
+  },
+  {
+   "item": "アッパーアームとリンク",
+   "parts": "(Upper_arm|Tie_rod|Toe_link)_.*",
+   "kg": 18,
+   "basis": "アッパーアーム 1本 3、タイロッドとトーリンク 1.5"
+  },
+  {
+   "item": "工具・ジャッキ・補修部品",
+   "pos": [
+    -1120,
+    0,
+    540
+   ],
+   "kg": 25,
+   "basis": "ジャッキ 10、工具 8、補修部品 7"
+  },
+  {
+   "item": "油類",
+   "pos": [
+    1150,
+    -150,
+    430
+   ],
+   "kg": 12,
+   "basis": "エンジン油 5、変速機油 3、ブレーキ油とパワステ油 2、ウォッシャー液 2"
+  },
+  {
+   "item": "座席の下の遮熱板",
+   "parts": "Heat_shield_exh",
+   "kg": 2,
+   "basis": "排気のトンネルの上のアルミ板"
+  },
+  {
+   "item": "補修用の予備のホース・ベルト・ナット類",
+   "pos": [
+    -900,
+    -560,
+    520
+   ],
+   "kg": 5,
+   "basis": "SS で交換できる分"
+  },
+  {
+   "item": "制動・クラッチのマスターシリンダと油の容器",
+   "parts": "(Brake|Clutch)_(master|pushrod|reservoir)",
+   "kg": 5,
+   "basis": "マスターシリンダ2個とロッド 3.5、油の容器2個と油 1.5"
+  }
+ ],
+ "targets": [
+  {
+   "name": "総重量",
+   "key": "total_kg",
+   "min": 1460,
+   "max": 1580
+  },
+  {
+   "name": "前の重さの割合",
+   "key": "front_pct",
+   "min": 54.8,
+   "max": 60.0
+  },
+  {
+   "name": "重心の高さ",
+   "key": "cg_z",
+   "max": 581
+  },
+  {
+   "name": "ヨー慣性",
+   "key": "yaw_inertia_kgm2",
+   "max": 1800
+  },
+  {
+   "name": "床下の地上高",
+   "key": "belly_z",
+   "min": 250
+  },
+  {
+   "name": "駆動系の最下部の地上高",
+   "key": "drive_min_z",
+   "min": 250
+  },
+  {
+   "name": "ホイールベース",
+   "key": "wheelbase",
+   "min": 2490,
+   "max": 2510
+  },
+  {
+   "name": "前トレッド",
+   "key": "track_front",
+   "min": 1565,
+   "max": 1575
+  },
+  {
+   "name": "後トレッド",
+   "key": "track_rear",
+   "min": 1565,
+   "max": 1575
+  },
+  {
+   "name": "全長",
+   "key": "length",
+   "min": 3900,
+   "max": 4100
+  },
+  {
+   "name": "全幅（ミラー込み）",
+   "key": "width",
+   "max": 1960
+  },
+  {
+   "name": "全高",
+   "key": "height",
+   "max": 1400
+  }
+ ]
+}

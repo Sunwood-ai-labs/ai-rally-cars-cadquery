@@ -1,0 +1,975 @@
+{
+ "limit_mm3": 500.0,
+ "latest_checkpoint": "041",
+ "parts": 606,
+ "pairs_checked": 2705,
+ "timing": {
+  "workers": 8,
+  "wall_s": 59,
+  "busy_s_per_worker": 56
+ },
+ "violations": [],
+ "errors": [],
+ "allowed": [
+  {
+   "a": "Chassis_front_pickup_L",
+   "b": "Chassis_front_rail_L",
+   "mm3": 189030,
+   "frac": 0.166,
+   "reason": "溶接: 腕の付け根の支柱を前の骨格レールに溶接（上限 346662、管の式）",
+   "cap": 346662
+  },
+  {
+   "a": "Chassis_front_pickup_R",
+   "b": "Chassis_front_rail_R",
+   "mm3": 189008,
+   "frac": 0.166,
+   "reason": "溶接: 腕の付け根の支柱を前の骨格レールに溶接（上限 346662、管の式）",
+   "cap": 346662
+  },
+  {
+   "a": "Chassis_rear_pickup_R",
+   "b": "Chassis_rear_rail_R",
+   "mm3": 181723,
+   "frac": 0.112,
+   "reason": "溶接: 腕の付け根の支柱を後ろの骨格レールに溶接（上限 184502、管の式）",
+   "cap": 184502
+  },
+  {
+   "a": "Chassis_rear_pickup_L",
+   "b": "Chassis_rear_rail_L",
+   "mm3": 181723,
+   "frac": 0.112,
+   "reason": "溶接: 腕の付け根の支柱を後ろの骨格レールに溶接（上限 184502、管の式）",
+   "cap": 184502
+  },
+  {
+   "a": "Chassis_rear_rail_R",
+   "b": "Chassis_rear_tower_R",
+   "mm3": 99061,
+   "frac": 0.045,
+   "reason": "溶接: ダンパー塔の柱の足を後ろの骨格レールに溶接（上限 99056、管の式）",
+   "cap": 99056
+  },
+  {
+   "a": "Chassis_rear_rail_L",
+   "b": "Chassis_rear_tower_L",
+   "mm3": 99061,
+   "frac": 0.045,
+   "reason": "溶接: ダンパー塔の柱の足を後ろの骨格レールに溶接（上限 99056、管の式）",
+   "cap": 99056
+  },
+  {
+   "a": "Cage_hoop_diagonal",
+   "b": "Cage_main_hoop",
+   "mm3": 84750,
+   "frac": 0.055,
+   "reason": "溶接: 斜めの管の両端を主輪の右足と左上の角に溶接（上限 120542、管の式）",
+   "cap": 120542
+  },
+  {
+   "a": "Cage_harness_bar",
+   "b": "Cage_main_hoop",
+   "mm3": 82438,
+   "frac": 0.037,
+   "reason": "溶接: ベルトの横管を主輪と斜めの管に溶接（上限 157431、管の式）",
+   "cap": 157431
+  },
+  {
+   "a": "Cage_door_bar_high_R",
+   "b": "Cage_door_bar_low_R",
+   "mm3": 74762,
+   "frac": 0.048,
+   "reason": "溶接: ドアの X 字の筋交いの交点（上限 88912、管の式）",
+   "cap": 88912
+  },
+  {
+   "a": "Cage_door_bar_high_L",
+   "b": "Cage_door_bar_low_L",
+   "mm3": 74761,
+   "frac": 0.048,
+   "reason": "溶接: ドアの X 字の筋交いの交点（上限 88912、管の式）",
+   "cap": 88912
+  },
+  {
+   "a": "Cage_harness_bar",
+   "b": "Cage_hoop_diagonal",
+   "mm3": 71553,
+   "frac": 0.047,
+   "reason": "溶接: ベルトの横管を主輪と斜めの管に溶接（上限 73653、管の式）",
+   "cap": 73653
+  },
+  {
+   "a": "Chassis_rear_crossmember_mid",
+   "b": "Chassis_rear_rail_R",
+   "mm3": 63877,
+   "frac": 0.024,
+   "reason": "溶接: 後ろの横管の節点（上限 130064、管の式）",
+   "cap": 130064
+  },
+  {
+   "a": "Chassis_rear_crossmember_mid",
+   "b": "Chassis_rear_rail_L",
+   "mm3": 63739,
+   "frac": 0.024,
+   "reason": "溶接: 後ろの横管の節点（上限 129923、管の式）",
+   "cap": 129923
+  },
+  {
+   "a": "Chassis_front_rail_R",
+   "b": "Chassis_front_tower_R",
+   "mm3": 63398,
+   "frac": 0.025,
+   "reason": "溶接: ダンパー塔の柱の足を前の骨格レールに溶接（上限 78861、管の式）",
+   "cap": 78861
+  },
+  {
+   "a": "Chassis_front_rail_L",
+   "b": "Chassis_front_tower_L",
+   "mm3": 63398,
+   "frac": 0.025,
+   "reason": "溶接: ダンパー塔の柱の足を前の骨格レールに溶接（上限 78861、管の式）",
+   "cap": 78861
+  },
+  {
+   "a": "Chassis_mid_outrigger1_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 60201,
+   "frac": 0.215,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 60202、管の式）",
+   "cap": 60202
+  },
+  {
+   "a": "Chassis_mid_outrigger1_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 60201,
+   "frac": 0.215,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 60202、管の式）",
+   "cap": 60202
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Cage_roof_diagonal",
+   "mm3": 56479,
+   "frac": 0.029,
+   "reason": "溶接: 主輪の上の角に屋根の管と後ろの支柱を溶接（上限 104221、管の式）",
+   "cap": 104221
+  },
+  {
+   "a": "Chassis_front_crossmember_cab",
+   "b": "Chassis_front_rail_L",
+   "mm3": 47608,
+   "frac": 0.03,
+   "reason": "溶接: 前の横管の節点（上限 170358、管の式）",
+   "cap": 170358
+  },
+  {
+   "a": "Chassis_front_crossmember_cab",
+   "b": "Chassis_front_rail_R",
+   "mm3": 47608,
+   "frac": 0.03,
+   "reason": "溶接: 前の横管の節点（上限 170358、管の式）",
+   "cap": 170358
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Chassis_front_rail_R",
+   "mm3": 44434,
+   "frac": 0.022,
+   "reason": "溶接: A ピラーの足を骨格の管に溶接（上限 53231、管の式）",
+   "cap": 53231
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Chassis_front_rail_L",
+   "mm3": 44433,
+   "frac": 0.022,
+   "reason": "溶接: A ピラーの足を骨格の管に溶接（上限 53231、管の式）",
+   "cap": 53231
+  },
+  {
+   "a": "Cage_front_crossbar",
+   "b": "Cage_roof_diagonal",
+   "mm3": 42536,
+   "frac": 0.028,
+   "reason": "溶接: 屋根の前の横管の節点（上限 47275、管の式）",
+   "cap": 47275
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Cage_rear_stay_L",
+   "mm3": 36268,
+   "frac": 0.015,
+   "reason": "溶接: 主輪の上の角に屋根の管と後ろの支柱を溶接（上限 80595、管の式）",
+   "cap": 80595
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Cage_rear_stay_R",
+   "mm3": 36268,
+   "frac": 0.015,
+   "reason": "溶接: 主輪の上の角に屋根の管と後ろの支柱を溶接（上限 80595、管の式）",
+   "cap": 80595
+  },
+  {
+   "a": "Chassis_mid_outrigger2_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 35468,
+   "frac": 0.427,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 35468、管の式）",
+   "cap": 35468
+  },
+  {
+   "a": "Chassis_mid_outrigger2_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 35468,
+   "frac": 0.427,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 35468、管の式）",
+   "cap": 35468
+  },
+  {
+   "a": "Chassis_mid_outrigger3_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 35468,
+   "frac": 0.427,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 35468、管の式）",
+   "cap": 35468
+  },
+  {
+   "a": "Chassis_mid_outrigger3_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 35468,
+   "frac": 0.427,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 35468、管の式）",
+   "cap": 35468
+  },
+  {
+   "a": "Aero_rear_bumper",
+   "b": "Chassis_rear_crossmember_tail",
+   "mm3": 35171,
+   "frac": 0.017,
+   "reason": "ボルト止め: 後ろバンパーの支柱を骨格の後端に止める（上限 78289、管の式）",
+   "cap": 78289
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Chassis_mid_outrigger1_R",
+   "mm3": 34605,
+   "frac": 0.124,
+   "reason": "溶接: 主輪の足の斜めの補強を足に溶接（上限 34605、管の式）",
+   "cap": 34605
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Chassis_mid_outrigger1_L",
+   "mm3": 34605,
+   "frac": 0.124,
+   "reason": "溶接: 主輪の足の斜めの補強を足に溶接（上限 34605、管の式）",
+   "cap": 34605
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Cage_roof_rail_L",
+   "mm3": 33736,
+   "frac": 0.029,
+   "reason": "溶接: 主輪の上の角に屋根の管と後ろの支柱を溶接（上限 78486、管の式）",
+   "cap": 78486
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Cage_roof_rail_R",
+   "mm3": 33736,
+   "frac": 0.029,
+   "reason": "溶接: 主輪の上の角に屋根の管と後ろの支柱を溶接（上限 78486、管の式）",
+   "cap": 78486
+  },
+  {
+   "a": "Aero_front_bumper",
+   "b": "Chassis_front_crossmember_nose",
+   "mm3": 33617,
+   "frac": 0.026,
+   "reason": "ボルト止め: 前バンパーの支柱を骨格の先端に止める（上限 241098、管の式）",
+   "cap": 241098
+  },
+  {
+   "a": "Cage_rear_stay_L",
+   "b": "Chassis_rear_rail_L",
+   "mm3": 31115,
+   "frac": 0.013,
+   "reason": "溶接: 後ろの支柱の足を後ろの骨格レールに溶接（上限 36283、管の式）",
+   "cap": 36283
+  },
+  {
+   "a": "Cage_rear_stay_R",
+   "b": "Chassis_rear_rail_R",
+   "mm3": 31115,
+   "frac": 0.013,
+   "reason": "溶接: 後ろの支柱の足を後ろの骨格レールに溶接（上限 36283、管の式）",
+   "cap": 36283
+  },
+  {
+   "a": "Cage_door_bar_low_L",
+   "b": "Cage_main_hoop",
+   "mm3": 29915,
+   "frac": 0.019,
+   "reason": "溶接: ドアの横棒の後ろ端を主輪に溶接（上限 29915、管の式）",
+   "cap": 29915
+  },
+  {
+   "a": "Cage_door_bar_low_R",
+   "b": "Cage_main_hoop",
+   "mm3": 29915,
+   "frac": 0.019,
+   "reason": "溶接: ドアの横棒の後ろ端を主輪に溶接（上限 29915、管の式）",
+   "cap": 29915
+  },
+  {
+   "a": "Chassis_rear_rail_R",
+   "b": "Cool_radiator_stay_R",
+   "mm3": 29860,
+   "frac": 0.321,
+   "reason": "溶接: 水冷器の支柱を後ろの骨格に溶接（上限 66938、管の式）",
+   "cap": 66938
+  },
+  {
+   "a": "Chassis_rear_rail_L",
+   "b": "Cool_radiator_stay_L",
+   "mm3": 29860,
+   "frac": 0.321,
+   "reason": "溶接: 水冷器の支柱を後ろの骨格に溶接（上限 66938、管の式）",
+   "cap": 66938
+  },
+  {
+   "a": "Cage_door_bar_high_L",
+   "b": "Cage_main_hoop",
+   "mm3": 29274,
+   "frac": 0.018,
+   "reason": "溶接: ドアの横棒の後ろ端を主輪に溶接（上限 29274、管の式）",
+   "cap": 29274
+  },
+  {
+   "a": "Cage_door_bar_high_R",
+   "b": "Cage_main_hoop",
+   "mm3": 29273,
+   "frac": 0.018,
+   "reason": "溶接: ドアの横棒の後ろ端を主輪に溶接（上限 29274、管の式）",
+   "cap": 29274
+  },
+  {
+   "a": "Cage_roof_diagonal",
+   "b": "Cage_roof_rail_L",
+   "mm3": 29129,
+   "frac": 0.025,
+   "reason": "溶接: 屋根の斜めの管の節点（上限 36048、管の式）",
+   "cap": 36048
+  },
+  {
+   "a": "Chassis_rear_crossmember_tail",
+   "b": "Chassis_rear_rail_L",
+   "mm3": 28696,
+   "frac": 0.014,
+   "reason": "溶接: 後ろの横管の節点（上限 64982、管の式）",
+   "cap": 64982
+  },
+  {
+   "a": "Chassis_rear_crossmember_tail",
+   "b": "Chassis_rear_rail_R",
+   "mm3": 28696,
+   "frac": 0.014,
+   "reason": "溶接: 後ろの横管の節点（上限 64982、管の式）",
+   "cap": 64982
+  },
+  {
+   "a": "Cage_roof_diagonal",
+   "b": "Cage_roof_rail_R",
+   "mm3": 27743,
+   "frac": 0.024,
+   "reason": "溶接: 屋根の斜めの管の節点（上限 35009、管の式）",
+   "cap": 35009
+  },
+  {
+   "a": "Aero_rear_bumper",
+   "b": "Trim_tow_hook_rear_L",
+   "mm3": 26156,
+   "frac": 0.322,
+   "reason": "溶接: けん引の輪をバンパーに溶接（上限 38030、管の式）",
+   "cap": 38030
+  },
+  {
+   "a": "Aero_rear_bumper",
+   "b": "Trim_tow_hook_rear_R",
+   "mm3": 26156,
+   "frac": 0.322,
+   "reason": "溶接: けん引の輪をバンパーに溶接（上限 38030、管の式）",
+   "cap": 38030
+  },
+  {
+   "a": "Aero_front_bumper",
+   "b": "Trim_tow_hook_front_L",
+   "mm3": 25973,
+   "frac": 0.32,
+   "reason": "溶接: けん引の輪をバンパーに溶接（上限 51563、管の式）",
+   "cap": 51563
+  },
+  {
+   "a": "Aero_front_bumper",
+   "b": "Trim_tow_hook_front_R",
+   "mm3": 25973,
+   "frac": 0.32,
+   "reason": "溶接: けん引の輪をバンパーに溶接（上限 51563、管の式）",
+   "cap": 51563
+  },
+  {
+   "a": "Cage_rear_stay_R",
+   "b": "Trim_spare_hump_bar_rear",
+   "mm3": 25573,
+   "frac": 0.023,
+   "reason": "溶接: 予備タイヤの受けの横管の端を後ろの支柱に溶接（上限 47964、管の式）",
+   "cap": 47964
+  },
+  {
+   "a": "Cage_rear_stay_L",
+   "b": "Trim_spare_hump_bar_rear",
+   "mm3": 25573,
+   "frac": 0.023,
+   "reason": "溶接: 予備タイヤの受けの横管の端を後ろの支柱に溶接（上限 47964、管の式）",
+   "cap": 47964
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Cage_door_bar_low_L",
+   "mm3": 25330,
+   "frac": 0.016,
+   "reason": "溶接: ドアの横棒の端を A ピラーに突き合わせて溶接（上限 25565、管の式）",
+   "cap": 25565
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Cage_door_bar_low_R",
+   "mm3": 25329,
+   "frac": 0.016,
+   "reason": "溶接: ドアの横棒の端を A ピラーに突き合わせて溶接（上限 25565、管の式）",
+   "cap": 25565
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Cage_door_bar_high_R",
+   "mm3": 25300,
+   "frac": 0.016,
+   "reason": "溶接: ドアの横棒の端を A ピラーに突き合わせて溶接（上限 25297、管の式）",
+   "cap": 25297
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Cage_door_bar_high_L",
+   "mm3": 25293,
+   "frac": 0.016,
+   "reason": "溶接: ドアの横棒の端を A ピラーに突き合わせて溶接（上限 25297、管の式）",
+   "cap": 25297
+  },
+  {
+   "a": "Chassis_front_rail_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 25212,
+   "frac": 0.007,
+   "reason": "溶接: 前の骨格レールと中央の骨格の継ぎ目（上限 76616、管の式）",
+   "cap": 76616
+  },
+  {
+   "a": "Chassis_front_rail_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 25212,
+   "frac": 0.007,
+   "reason": "溶接: 前の骨格レールと中央の骨格の継ぎ目（上限 76616、管の式）",
+   "cap": 76616
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Chassis_mid_sill_R",
+   "mm3": 24932,
+   "frac": 0.009,
+   "reason": "溶接: 主輪の足を中央の骨格に溶接（上限 67678、管の式）",
+   "cap": 67678
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Chassis_mid_sill_L",
+   "mm3": 24932,
+   "frac": 0.009,
+   "reason": "溶接: 主輪の足を中央の骨格に溶接（上限 67678、管の式）",
+   "cap": 67678
+  },
+  {
+   "a": "Chassis_mid_cross3_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 24795,
+   "frac": 0.049,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 29092、管の式）",
+   "cap": 29092
+  },
+  {
+   "a": "Chassis_mid_cross2_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 24795,
+   "frac": 0.049,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 28672、管の式）",
+   "cap": 28672
+  },
+  {
+   "a": "Chassis_mid_cross1_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 24795,
+   "frac": 0.049,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 28672、管の式）",
+   "cap": 28672
+  },
+  {
+   "a": "Chassis_mid_cross1_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 24794,
+   "frac": 0.049,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 28672、管の式）",
+   "cap": 28672
+  },
+  {
+   "a": "Chassis_mid_cross3_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 24794,
+   "frac": 0.049,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 29092、管の式）",
+   "cap": 29092
+  },
+  {
+   "a": "Chassis_mid_cross2_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 24794,
+   "frac": 0.049,
+   "reason": "溶接: 中央の横管と張り出しを中央レールに溶接（上限 28672、管の式）",
+   "cap": 28672
+  },
+  {
+   "a": "Chassis_mid_outrigger2_L",
+   "b": "Chassis_mid_sill_L",
+   "mm3": 24368,
+   "frac": 0.294,
+   "reason": "溶接: 張り出しの先に敷居の管を溶接（上限 24366、管の式）",
+   "cap": 24366
+  },
+  {
+   "a": "Chassis_mid_outrigger2_R",
+   "b": "Chassis_mid_sill_R",
+   "mm3": 24368,
+   "frac": 0.294,
+   "reason": "溶接: 張り出しの先に敷居の管を溶接（上限 24366、管の式）",
+   "cap": 24366
+  },
+  {
+   "a": "Aero_front_bumper",
+   "b": "Chassis_front_rail_L",
+   "mm3": 23891,
+   "frac": 0.006,
+   "reason": "ボルト止め: 前バンパーの支柱を骨格の先端に止める（上限 174872、管の式）",
+   "cap": 174872
+  },
+  {
+   "a": "Aero_front_bumper",
+   "b": "Chassis_front_rail_R",
+   "mm3": 23891,
+   "frac": 0.006,
+   "reason": "ボルト止め: 前バンパーの支柱を骨格の先端に止める（上限 174872、管の式）",
+   "cap": 174872
+  },
+  {
+   "a": "Chassis_front_rail_R",
+   "b": "Trim_spare_nose_cradle",
+   "mm3": 22578,
+   "frac": 0.026,
+   "reason": "溶接: 鼻の予備タイヤの受け台を前の骨格レールに溶接（上限 22639、管の式）",
+   "cap": 22639
+  },
+  {
+   "a": "Chassis_front_rail_L",
+   "b": "Trim_spare_nose_cradle",
+   "mm3": 22578,
+   "frac": 0.026,
+   "reason": "溶接: 鼻の予備タイヤの受け台を前の骨格レールに溶接（上限 22639、管の式）",
+   "cap": 22639
+  },
+  {
+   "a": "Cage_hoop_diagonal",
+   "b": "Cage_roof_diagonal",
+   "mm3": 21625,
+   "frac": 0.014,
+   "reason": "溶接: 屋根の斜めの管の節点（上限 29626、管の式）",
+   "cap": 29626
+  },
+  {
+   "a": "Cage_rear_stay_L",
+   "b": "Trim_spare_hump_bar_front",
+   "mm3": 19896,
+   "frac": 0.016,
+   "reason": "溶接: 予備タイヤの受けの横管の端を後ろの支柱に溶接（上限 19896、管の式）",
+   "cap": 19896
+  },
+  {
+   "a": "Cage_rear_stay_R",
+   "b": "Trim_spare_hump_bar_front",
+   "mm3": 19896,
+   "frac": 0.016,
+   "reason": "溶接: 予備タイヤの受けの横管の端を後ろの支柱に溶接（上限 19896、管の式）",
+   "cap": 19896
+  },
+  {
+   "a": "Chassis_front_tower_L",
+   "b": "Fender_F_stay_L",
+   "mm3": 19131,
+   "frac": 0.068,
+   "reason": "ボルト止め: 前の泥よけの支柱をダンパー塔に止める（上限 19344、管の式）",
+   "cap": 19344
+  },
+  {
+   "a": "Chassis_front_tower_R",
+   "b": "Fender_F_stay_R",
+   "mm3": 19130,
+   "frac": 0.068,
+   "reason": "ボルト止め: 前の泥よけの支柱をダンパー塔に止める（上限 19344、管の式）",
+   "cap": 19344
+  },
+  {
+   "a": "Chassis_front_battery_tray",
+   "b": "Chassis_front_rail_L",
+   "mm3": 18577,
+   "frac": 0.025,
+   "reason": "溶接: 蓄電池の台の吊り管を前の骨格レールに溶接（上限 19467、管の式）",
+   "cap": 19467
+  },
+  {
+   "a": "Chassis_front_battery_tray",
+   "b": "Chassis_front_rail_R",
+   "mm3": 18577,
+   "frac": 0.025,
+   "reason": "溶接: 蓄電池の台の吊り管を前の骨格レールに溶接（上限 19467、管の式）",
+   "cap": 19467
+  },
+  {
+   "a": "Chassis_front_crossmember_nose",
+   "b": "Chassis_front_rail_R",
+   "mm3": 17220,
+   "frac": 0.013,
+   "reason": "溶接: 前の横管の節点（上限 50579、管の式）",
+   "cap": 50579
+  },
+  {
+   "a": "Chassis_front_crossmember_nose",
+   "b": "Chassis_front_rail_L",
+   "mm3": 17220,
+   "frac": 0.013,
+   "reason": "溶接: 前の横管の節点（上限 50579、管の式）",
+   "cap": 50579
+  },
+  {
+   "a": "Aero_mudflap_R_stay_R",
+   "b": "Chassis_rear_rail_R",
+   "mm3": 17013,
+   "frac": 0.067,
+   "reason": "溶接: 後ろの泥よけの管を後ろの骨格に溶接（上限 17225、管の式）",
+   "cap": 17225
+  },
+  {
+   "a": "Aero_mudflap_R_stay_L",
+   "b": "Chassis_rear_rail_L",
+   "mm3": 17012,
+   "frac": 0.067,
+   "reason": "溶接: 後ろの泥よけの管を後ろの骨格に溶接（上限 17225、管の式）",
+   "cap": 17225
+  },
+  {
+   "a": "Chassis_rear_crossmember_tail",
+   "b": "Chassis_skid_hanger_r_L",
+   "mm3": 16684,
+   "frac": 0.187,
+   "reason": "溶接: 保護板の吊り金具を後端の横管に溶接（上限 16684、管の式）",
+   "cap": 16684
+  },
+  {
+   "a": "Chassis_rear_crossmember_tail",
+   "b": "Chassis_skid_hanger_r_R",
+   "mm3": 16684,
+   "frac": 0.187,
+   "reason": "溶接: 保護板の吊り金具を後端の横管に溶接（上限 16684、管の式）",
+   "cap": 16684
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 15949,
+   "frac": 0.004,
+   "reason": "溶接: 主輪の足を中央の骨格に溶接（上限 90469、管の式）",
+   "cap": 90469
+  },
+  {
+   "a": "Cage_main_hoop",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 15949,
+   "frac": 0.004,
+   "reason": "溶接: 主輪の足を中央の骨格に溶接（上限 90469、管の式）",
+   "cap": 90469
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Chassis_mid_rail_R",
+   "mm3": 14232,
+   "frac": 0.007,
+   "reason": "溶接: A ピラーの足を骨格の管に溶接（上限 42777、管の式）",
+   "cap": 42777
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Chassis_mid_rail_L",
+   "mm3": 14232,
+   "frac": 0.007,
+   "reason": "溶接: A ピラーの足を骨格の管に溶接（上限 42777、管の式）",
+   "cap": 42777
+  },
+  {
+   "a": "Cage_hoop_diagonal",
+   "b": "Cage_rear_stay_L",
+   "mm3": 14185,
+   "frac": 0.009,
+   "reason": "溶接: 主輪の斜めの管の上端の節点（上限 22242、管の式）",
+   "cap": 22242
+  },
+  {
+   "a": "Cage_front_crossbar",
+   "b": "Cage_roof_rail_L",
+   "mm3": 13923,
+   "frac": 0.012,
+   "reason": "溶接: 屋根の前の横管の節点（上限 28400、管の式）",
+   "cap": 28400
+  },
+  {
+   "a": "Cage_front_crossbar",
+   "b": "Cage_roof_rail_R",
+   "mm3": 13923,
+   "frac": 0.012,
+   "reason": "溶接: 屋根の前の横管の節点（上限 28400、管の式）",
+   "cap": 28400
+  },
+  {
+   "a": "Trim_spare_hump_bar_front",
+   "b": "Trim_spare_hump_spine",
+   "mm3": 13101,
+   "frac": 0.029,
+   "reason": "溶接: 予備タイヤの受けの縦管と横管の節点（上限 13101、管の式）",
+   "cap": 13101
+  },
+  {
+   "a": "Trim_spare_hump_bar_rear",
+   "b": "Trim_spare_hump_spine",
+   "mm3": 13101,
+   "frac": 0.029,
+   "reason": "溶接: 予備タイヤの受けの縦管と横管の節点（上限 13101、管の式）",
+   "cap": 13101
+  },
+  {
+   "a": "Aero_rear_bumper",
+   "b": "Chassis_rear_rail_R",
+   "mm3": 12321,
+   "frac": 0.003,
+   "reason": "ボルト止め: 後ろバンパーの支柱を骨格の後端に止める（上限 46915、管の式）",
+   "cap": 46915
+  },
+  {
+   "a": "Aero_rear_bumper",
+   "b": "Chassis_rear_rail_L",
+   "mm3": 12321,
+   "frac": 0.003,
+   "reason": "ボルト止め: 後ろバンパーの支柱を骨格の後端に止める（上限 46915、管の式）",
+   "cap": 46915
+  },
+  {
+   "a": "Chassis_mid_outrigger3_R",
+   "b": "Chassis_mid_sill_R",
+   "mm3": 12183,
+   "frac": 0.147,
+   "reason": "溶接: 張り出しの先に敷居の管を溶接（上限 24366、管の式）",
+   "cap": 24366
+  },
+  {
+   "a": "Chassis_mid_outrigger3_L",
+   "b": "Chassis_mid_sill_L",
+   "mm3": 12183,
+   "frac": 0.147,
+   "reason": "溶接: 張り出しの先に敷居の管を溶接（上限 24366、管の式）",
+   "cap": 24366
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Cage_dash_bar",
+   "mm3": 10755,
+   "frac": 0.005,
+   "reason": "溶接: ダッシュの横管の端を A ピラーに溶接（上限 25045、管の式）",
+   "cap": 25045
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Cage_dash_bar",
+   "mm3": 10755,
+   "frac": 0.005,
+   "reason": "溶接: ダッシュの横管の端を A ピラーに溶接（上限 25045、管の式）",
+   "cap": 25045
+  },
+  {
+   "a": "Chassis_front_rail_L",
+   "b": "Chassis_mid_cross3_L",
+   "mm3": 10174,
+   "frac": 0.02,
+   "reason": "溶接: 前の骨格レールと中央の骨格の継ぎ目（上限 56968、管の式）",
+   "cap": 56968
+  },
+  {
+   "a": "Chassis_front_rail_R",
+   "b": "Chassis_mid_cross3_R",
+   "mm3": 10173,
+   "frac": 0.02,
+   "reason": "溶接: 前の骨格レールと中央の骨格の継ぎ目（上限 56968、管の式）",
+   "cap": 56968
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Cage_front_crossbar",
+   "mm3": 9486,
+   "frac": 0.006,
+   "reason": "溶接: A ピラー上端の屋根の節点（上限 30735、管の式）",
+   "cap": 30735
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Cage_front_crossbar",
+   "mm3": 9486,
+   "frac": 0.006,
+   "reason": "溶接: A ピラー上端の屋根の節点（上限 30735、管の式）",
+   "cap": 30735
+  },
+  {
+   "a": "Cage_rear_stay_L",
+   "b": "Cage_roof_diagonal",
+   "mm3": 8687,
+   "frac": 0.004,
+   "reason": "溶接: 屋根の斜めの管の節点（上限 33814、管の式）",
+   "cap": 33814
+  },
+  {
+   "a": "Chassis_front_crossmember_nose",
+   "b": "Chassis_skid_hanger_f_L",
+   "mm3": 7962,
+   "frac": 0.355,
+   "reason": "溶接: 保護板の吊り金具を鼻の横管に溶接（上限 7962、管の式）",
+   "cap": 7962
+  },
+  {
+   "a": "Chassis_front_crossmember_nose",
+   "b": "Chassis_skid_hanger_f_R",
+   "mm3": 7962,
+   "frac": 0.355,
+   "reason": "溶接: 保護板の吊り金具を鼻の横管に溶接（上限 7962、管の式）",
+   "cap": 7962
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Cage_roof_rail_L",
+   "mm3": 6476,
+   "frac": 0.006,
+   "reason": "溶接: A ピラー上端と屋根の縦管の節点（上限 37601、管の式）",
+   "cap": 37601
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Cage_roof_rail_R",
+   "mm3": 6476,
+   "frac": 0.006,
+   "reason": "溶接: A ピラー上端と屋根の縦管の節点（上限 37601、管の式）",
+   "cap": 37601
+  },
+  {
+   "a": "Cage_hoop_diagonal",
+   "b": "Cage_roof_rail_L",
+   "mm3": 6476,
+   "frac": 0.006,
+   "reason": "溶接: 主輪の斜めの管の上端の節点（上限 20317、管の式）",
+   "cap": 20317
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Cage_roof_diagonal",
+   "mm3": 5914,
+   "frac": 0.003,
+   "reason": "溶接: A ピラー上端の屋根の節点（上限 39998、管の式）",
+   "cap": 39998
+  },
+  {
+   "a": "Cage_rear_stay_R",
+   "b": "Cage_roof_rail_R",
+   "mm3": 2192,
+   "frac": 0.002,
+   "reason": "溶接: 後ろの支柱の上端の節点（上限 71602、管の式）",
+   "cap": 71602
+  },
+  {
+   "a": "Cage_rear_stay_L",
+   "b": "Cage_roof_rail_L",
+   "mm3": 2192,
+   "frac": 0.002,
+   "reason": "溶接: 後ろの支柱の上端の節点（上限 71602、管の式）",
+   "cap": 71602
+  },
+  {
+   "a": "Chassis_rear_pickup_L",
+   "b": "Chassis_rear_tower_L",
+   "mm3": 2065,
+   "frac": 0.001,
+   "reason": "溶接: 塔の柱の足と付け根の支柱の節点（上限 16840、管の式）",
+   "cap": 16840
+  },
+  {
+   "a": "Chassis_rear_pickup_R",
+   "b": "Chassis_rear_tower_R",
+   "mm3": 2062,
+   "frac": 0.001,
+   "reason": "溶接: 塔の柱の足と付け根の支柱の節点（上限 16840、管の式）",
+   "cap": 16840
+  },
+  {
+   "a": "Cage_a_pillar_L",
+   "b": "Chassis_mid_cross3_L",
+   "mm3": 1033,
+   "frac": 0.002,
+   "reason": "溶接: A ピラーの足を骨格の管に溶接（上限 19650、管の式）",
+   "cap": 19650
+  },
+  {
+   "a": "Cage_a_pillar_R",
+   "b": "Chassis_mid_cross3_R",
+   "mm3": 1033,
+   "frac": 0.002,
+   "reason": "溶接: A ピラーの足を骨格の管に溶接（上限 19650、管の式）",
+   "cap": 19650
+  },
+  {
+   "a": "Chassis_front_pickup_R",
+   "b": "Chassis_front_tower_R",
+   "mm3": 856,
+   "frac": 0.001,
+   "reason": "溶接: 塔の柱の足と付け根の支柱の節点（上限 38227、管の式）",
+   "cap": 38227
+  },
+  {
+   "a": "Chassis_front_pickup_L",
+   "b": "Chassis_front_tower_L",
+   "mm3": 856,
+   "frac": 0.001,
+   "reason": "溶接: 塔の柱の足と付け根の支柱の節点（上限 38227、管の式）",
+   "cap": 38227
+  }
+ ]
+}

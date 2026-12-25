@@ -1,0 +1,11 @@
+[project]
+name = "ai-rally-cars-cadquery"
+version = "1.0.0"
+description = "Three fictional rally cars designed by AI models in CadQuery, with the pipeline that turned their design history into films"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = ["cadquery==2.8.0", "trimesh==5.2.6", "moderngl==5.13.0", "pillow==13.0.0", "scipy==1.18.1", "numpy==2.5.5"]
+
+[tool.uv]
+package = false
