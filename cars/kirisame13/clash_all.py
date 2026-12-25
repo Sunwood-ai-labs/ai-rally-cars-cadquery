@@ -94,7 +94,7 @@ def check(P, n=8, only=None, write=True, quiet=False):
     from allow import registry
     pr, hit, timing, _ = sweep(P, n, only)
     A, V, E = report(P, hit, timing, registry())
-    last = sorted(d.name for d in (ROOT / "checkpoints").iterdir())[-1]
+    last = max((d.name for d in (ROOT / "checkpoints").glob("[0-9]*")), default=None)    # 初回はまだ保存がない
     if only:
         if not quiet:
             for v in V: print("  NG", v["mm3"], v["frac"], v["a"], "|", v["b"], "上限", v.get("cap"))
@@ -146,7 +146,7 @@ def final(P, n=8, quiet=False, brep_dir=None, notched=None):
     for name, v in lr["cabin_liner_overlap"]:
         V.append(dict(a="Cabin_liner", b=name, mm3=v, frac=0., reason=None, cap=0))
     if lr["nbad"]: V.append(dict(a=lr["bad"][0][1], b="(内張りが車内の空間に出ている)", mm3=lr["nbad"], frac=0., reason=None, cap=0))
-    last = sorted(d.name for d in (ROOT / "checkpoints").iterdir())[-1]
+    last = max((d.name for d in (ROOT / "checkpoints").glob("[0-9]*")), default=None)    # 初回はまだ保存がない
     json.dump(dict(limit_mm3=LIMIT, latest_checkpoint=last, parts=len(P), parts_vs_previous=dict(missing=gone, added=added), pairs_checked=len(pr), timing=timing, violations=V, errors=E, allowed=A,
                    liner_rays=lr, notched=[dict(part=a, by=b, mm3=v) for a, b, v in car.FITTED], notch_failed=[list(f) for f in fit_failed()],
                    notch_dropped=[dict(part=a, mm3=b) for a, b in fit.DROPPED]),
