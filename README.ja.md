@@ -42,6 +42,8 @@
 
 車ができていく場面は、設計中に保存された形をそのまま描き直したものです。軸を流れる光と滑車の回転は映像の演出です。
 
+KAGARI 86の動画と制作の裏側は、[Xにも投稿しました](https://x.com/hAru_mAki_ch/status/2136358123023806469)。
+
 **この動画の作り方**は、[Dark Studio X-ray Making Film](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/README.ja.md) というAIエージェント用スキルにしました。見た目の決まり、場面の順番、カメラ、音、確かめ方が入っています。
 
 [![暗闇スタジオ・透視のメイキング動画スキル](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/assets/readme/header.ja.png)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/README.ja.md)

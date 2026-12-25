@@ -42,6 +42,8 @@ Each film is about two minutes, with music and sound. Captions are in Japanese.
 
 Nothing in the build-up is staged from imagination: the films re-render the shapes saved during design. Light running along the shafts and spinning pulleys are visual effects.
 
+The KAGARI 86 film and the story behind it were also [posted on X](https://x.com/hAru_mAki_ch/status/2136358123023806469) in Japanese.
+
 **How were these films made?** [Dark Studio X-ray Making Film](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film) is the agent skill for this style. It covers the look, scene order, camera, sound and checks.
 
 [![Dark Studio X-ray Making Film: an agent skill for films from saved design versions](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/assets/readme/header.png)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film)
