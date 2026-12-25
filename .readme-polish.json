@@ -1,0 +1,16 @@
+{
+  "readmes": ["README.md", "README.ja.md"],
+  "header": "assets/readme/header.png",
+  "badges": [
+    {"image": "https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/actions/workflows/ci.yml/badge.svg?branch=main", "link": "https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/actions/workflows/ci.yml"},
+    {"image": "https://img.shields.io/github/v/release/Sunwood-ai-labs/ai-rally-cars-cadquery", "link": "https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/releases/latest"},
+    {"image": "https://img.shields.io/github/license/Sunwood-ai-labs/ai-rally-cars-cadquery", "link": "https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/blob/main/LICENSE"}
+  ],
+  "demo": {"url": "https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/?lang=en", "desktop": "assets/readme/demo-desktop.png", "mobile": "assets/readme/demo-mobile.png"},
+  "locales": {
+    "README.ja.md": {
+      "header": "assets/readme/header.ja.png",
+      "demo": {"url": "https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/?lang=ja", "desktop": "assets/readme/demo-desktop.ja.png", "mobile": "assets/readme/demo-mobile.ja.png"}
+    }
+  }
+}
