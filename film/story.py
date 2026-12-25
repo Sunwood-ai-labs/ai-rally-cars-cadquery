@@ -3,7 +3,7 @@ import sys,os; src=open(os.path.dirname(os.path.abspath(__file__))+"/scene.py",e
 ST=import_module("story_"+cn); BEAT={b[0]:b for b in ST.B}; CP=lambda i:f"{ROOT}cars/{DIR[cn]}/checkpoints/{i:03d}"; AMB=K["acc"]
 def fresh(white):
     global S; bpy.ops.wm.read_factory_settings(use_empty=True); import studio; studio.sc=bpy.context.scene; studio.MATS.clear(); globals()["sc"]=studio.sc; S=dict(L=light() if white else dark()); S["c"]=camera(); engine("C",int(os.environ.get("SPP","24"))); dev=os.environ.get("GPU","")
-    for d in bpy.context.preferences.addons["cycles"].preferences.devices: d.use=dev in d.name and d.type=="OPTIX"
+    for d in bpy.context.preferences.addons["cycles"].preferences.devices: d.use=dev in d.name and d.type==os.environ.get("DEVICE","OPTIX")
     if "CAB" in S["L"]: S["L"]["CAB"].visible_glossy=False
     if not white:
         for k in ("SIDE_L","SIDE_R","BACK","NOSE"): C_=bpy.data.collections.new("X_"+k); C_.objects.link(bpy.data.objects["FLOOR"]); S["L"][k].light_linking.receiver_collection=C_; C_.collection_objects[0].light_linking.link_state="EXCLUDE"

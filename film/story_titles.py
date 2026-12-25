@@ -1,12 +1,12 @@
 """story_titles.py CAR still ID:t ... | seg ID OUT.mp4   ゼロから育つ物語の文字の層"""
 import sys,os,re,json,glob,subprocess,datetime; from importlib import import_module; import titles as Q; from titles import *; from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-cn=sys.argv[1]; ST=import_module("story_"+cn); K=CARS[cn]; BEAT={b[0]:b for b in ST.B}; FR=f"{R}film/fr/{cn}/"; w=(255,255,255); b=(23,26,32); RED=(206,30,18); AMB=(176,108,22); AMBL=(255,196,120); T0=T(cn); IDS=[x[0] for x in ST.B]
+cn=sys.argv[1]; os.makedirs("test",exist_ok=True); ST=import_module("story_"+cn); K=CARS[cn]; BEAT={b[0]:b for b in ST.B}; FR=f"{R}film/fr/{cn}/"; w=(255,255,255); b=(23,26,32); RED=(206,30,18); AMB=(176,108,22); AMBL=(255,196,120); T0=T(cn); IDS=[x[0] for x in ST.B]
 ts={}; acc=0; pv=None
 for d in sorted(glob.glob(f"{R}cars/{DIR[cn]}/checkpoints/*")):
     if os.path.isfile(d+"/parts.json"):
         j=json.load(open(d+"/parts.json",encoding="utf8")); t_=datetime.datetime.fromisoformat(j["t"]); g=(t_-pv).total_seconds() if pv else 0; acc+=g if g<2400 else 0; pv=t_; ts[int(os.path.basename(d))]=(len(j["parts"]),acc)
 hm=lambda s:f"{int(s//3600)}:{int(s%3600//60):02d}"
-MONO=ImageFont.truetype("C:/Windows/Fonts/consola.ttf",23); BG=None
+MONO=mono(23); BG=None
 def bottom(d,L,al,col,prog=None): T0.specs(d,L,al,col)
 def draw(id,t):
     global BG

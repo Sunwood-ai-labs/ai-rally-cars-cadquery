@@ -9,6 +9,12 @@ def F(sz,w=500,jp=False):
         else: f=ImageFont.truetype("C:/Windows/Fonts/NotoSansJP-VF.ttf" if jp else R+"film/fonts/Inter.ttf",sz); f.set_variation_by_axes([w] if jp else [32 if sz>=32 else 14,w])
         _f[k]=f
     return _f[k]
+def mono(sz):
+    """コードを打つ場面の等幅の文字。無ければ解星デコールで代える"""
+    for f in("C:/Windows/Fonts/consola.ttf","DejaVuSansMono.ttf","Menlo.ttc"):
+        try: return ImageFont.truetype(f,sz)
+        except OSError: pass
+    return F(sz,500,True)
 isj=lambda c:ord(c)>0x2fff
 def runs(s): return re.findall(r"[\u3000-\uffff]+|[^\u3000-\uffff]+",s)
 def tw(s,sz,w,tr=0): return sum(F(sz,w,isj(x[0])).getlength(x)+tr*len(x) for x in runs(s))

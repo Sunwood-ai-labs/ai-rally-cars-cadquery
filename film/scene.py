@@ -41,7 +41,7 @@ def setup(seg):
             elif p["name"] in("Halfshaft_L","Halfshaft_R"): pass
     if seg in rig.MO: S["rig"]=rig.Rig(sc,[(p["name"],o) for o,p in zip(S["O"],S["j"]["parts"])],DUR[seg],rig.MO[seg],seg in("drive","end","eng"),seg=="end")
     S["L"]["CAB"].visible_glossy=False; S["L"]["CAB"].location=K.get("cab",S["L"]["CAB"].location); S["c"]=camera(); engine("C",int(os.environ.get("SPP","48"))); dev=os.environ.get("GPU","")
-    for d in bpy.context.preferences.addons["cycles"].preferences.devices: d.use=dev in d.name and d.type=="OPTIX"
+    for d in bpy.context.preferences.addons["cycles"].preferences.devices: d.use=dev in d.name and d.type==os.environ.get("DEVICE","OPTIX")
 def bb(rx):
     k=[i for i,p in enumerate(S["j"]["parts"]) if re.search(rx,p["group"])]; return S["lo"][k].min(0),S["hi"][k].max(0)
 def lamps(v):

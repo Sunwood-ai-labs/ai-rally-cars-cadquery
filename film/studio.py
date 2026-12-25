@@ -1,7 +1,7 @@
 """studio.py : CadQueryの記録(mesh.npz, parts.json)をBlenderのスタジオに置く共通部品"""
 import bpy,json,math,re,rig,numpy as np
 from mathutils import Vector,Matrix
-ROOT=str(__import__("pathlib").Path(__file__).resolve().parents[1]).replace("\\","/")+"/"; sc=bpy.context.scene
+ROOT=str(__import__("pathlib").Path(__file__).resolve().parents[1]).replace("\\","/")+"/"; sc=bpy.context.scene; DEVICE=__import__("os").environ.get("DEVICE","OPTIX")   # OPTIX, CUDA, HIP, METAL, ONEAPI, CPU
 lin=lambda h:[(c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4) for c in(int(h[k:k+2],16)/255 for k in(1,3,5))]
 OUT=re.compile("^(body|door_|hood|trunk|roof|glass|livery|aero)"); MATS={}
 def clear(): bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -80,8 +80,8 @@ def aim(o,e,t,lens): o.location=e; o.rotation_euler=(Vector(t)-Vector(e)).to_tra
 def engine(kind,spp=64,res=(1920,1080)):
     r=sc.render; r.resolution_x,r.resolution_y=res; r.resolution_percentage=int(__import__("os").environ.get("PCT","100")); r.fps=30; r.image_settings.file_format="JPEG"; r.image_settings.quality=95; sc.view_settings.view_transform="AgX"; sc.view_settings.look="AgX - Medium High Contrast"; r.film_transparent=False
     if kind=="C":
-        r.engine="CYCLES"; p=bpy.context.preferences.addons["cycles"].preferences; p.compute_device_type="OPTIX"; p.refresh_devices()
-        for d in p.devices: d.use=d.type=="OPTIX"
-        c=sc.cycles; c.device="GPU"; c.samples=spp; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser="OPTIX"; c.max_bounces=6; c.transparent_max_bounces=24; c.sample_clamp_indirect=4; c.caustics_reflective=c.caustics_refractive=False; r.use_persistent_data=True
+        r.engine="CYCLES"; p=bpy.context.preferences.addons["cycles"].preferences; p.compute_device_type="NONE" if DEVICE=="CPU" else DEVICE; p.refresh_devices()
+        for d in p.devices: d.use=d.type==DEVICE
+        c=sc.cycles; c.device="CPU" if DEVICE=="CPU" else "GPU"; c.samples=spp; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser="OPTIX" if DEVICE=="OPTIX" else "OPENIMAGEDENOISE"; c.max_bounces=6; c.transparent_max_bounces=24; c.sample_clamp_indirect=4; c.caustics_reflective=c.caustics_refractive=False; r.use_persistent_data=True
     else:
         r.engine="BLENDER_EEVEE_NEXT"; e=sc.eevee; e.taa_render_samples=spp; e.use_raytracing=True; e.ray_tracing_options.resolution_scale="1"

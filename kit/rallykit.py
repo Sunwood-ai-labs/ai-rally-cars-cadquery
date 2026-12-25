@@ -1,4 +1,4 @@
-"""rallykit: 3台共通の記録・描画・検査キット（CadQuery 2.8）。使い方は docs/00_shared-spec.md
+"""rallykit: 3台共通の記録・描画・検査キット（CadQuery 2.8）。cadquery、moderngl、trimesh、pillow を使う
 座標: mm、+X=前、+Y=左、+Z=上、地面 Z=0、原点=ホイールベース中央の真下（車体中心線 Y=0）"""
 import json,sys,time,re,hashlib,shutil,datetime,pathlib,numpy as np
 MAT={"paint":(.55,.35,1.),"gloss":(.6,.2,1.),"metal":(.9,.5,1.),"rubber":(.08,.0,1.),"fabric":(.03,.0,1.),"plastic":(.2,.05,1.),"carbon":(.45,.1,1.),"glass":(.9,.4,.28),"lens":(.9,.4,.55),"light":(.2,1.,1.)}
