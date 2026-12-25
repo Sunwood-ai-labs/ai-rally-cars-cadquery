@@ -1,8 +1,8 @@
 # Film pipeline / 動画の作り方
 
-Why each scene looks and sounds the way it does: [Making Film Playbook](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film)
+Why each scene looks and sounds the way it does: [Dark Studio X-ray Making Film](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film)
 
-場面ごとの考え方は [Making Film Playbook](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/README.ja.md) にあります。
+場面ごとの考え方は [Dark Studio X-ray Making Film](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/README.ja.md) にあります。
 
 ## Before you start / 用意するもの
 

@@ -42,9 +42,9 @@ Each film is about two minutes, with music and sound. Captions are in Japanese.
 
 Nothing in the build-up is staged from imagination: the films re-render the shapes saved during design. Light running along the shafts and spinning pulleys are visual effects.
 
-**How were these films made?** [Making Film Playbook](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film) covers the look, the scene order, camera, sound and checks, and includes an agent skill.
+**How were these films made?** [Dark Studio X-ray Making Film](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film) is the agent skill for this style. It covers the look, scene order, camera, sound and checks.
 
-[![Making Film Playbook: how to make a film from saved design versions](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/assets/readme/header.png)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film)
+[![Dark Studio X-ray Making Film: an agent skill for films from saved design versions](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/assets/readme/header.png)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film)
 
 ## 🛠️ Build a car
 
