@@ -48,7 +48,8 @@ export const T = {
     revH: '最初の形から、完成まで', revP: 'AIが保存するたびに残した、その時点の車です。つまみを動かすと、形が決まるまでの順番をたどれます。', rev: (n, p) => `${n}版目　${p}部品`,
     whyH: '困りごとが、形を決めた', filmH: 'メイキング動画', filmP: '同じ記録をBlenderで描き直した、約2分の映像です。曲と効果音が入っています。',
     makeH: 'この車を、手元で作る', makeP: 'CadQueryのコードから全部品を作り直して、STEPとGLBを書き出します。', src: 'この車の設計コードと記録を読む',
-    foot: '架空の車です。数字は仮定を置いた設計計算で、実車での検証はしていません。'
+    foot: '架空の車です。数字は仮定を置いた設計計算で、実車での検証はしていません。',
+    how: '動画の作り方を見る'
   },
   en: {
     title: 'Three AI-designed rally cars, assembled part by part', skip: 'Skip to revisions', code: 'View code', other: '日本語', parts: 'parts', play: 'Assemble', pause: 'Pause',
@@ -57,6 +58,7 @@ export const T = {
     revH: 'From the first shape to the finished car', revP: 'Each image is the car as the AI saved it at that moment. Move the slider to follow how the shape was decided. Notes are in the original Japanese.', rev: (n, p) => `Revision ${n}, ${p} parts`,
     whyH: 'Problems decided the shape', filmH: 'Making film', filmP: 'About two minutes, re-rendered in Blender from the same design records, with music and sound. Captions are in Japanese.',
     makeH: 'Build this car yourself', makeP: 'The CadQuery code rebuilds every part and writes STEP and GLB files.', src: 'Read this car’s design code and records',
-    foot: 'These cars are fictional. The figures are design calculations based on assumptions and have not been tested on a real vehicle.'
+    foot: 'These cars are fictional. The figures are design calculations based on assumptions and have not been tested on a real vehicle.',
+    how: 'How the films were made'
   }
 };

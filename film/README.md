@@ -1,5 +1,9 @@
 # Film pipeline / 動画の作り方
 
+Why each scene looks and sounds the way it does: [Making Film Playbook](https://github.com/Sunwood-ai-labs/making-film-playbook)
+
+場面ごとの考え方は [Making Film Playbook](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/README.ja.md) にあります。
+
 ## Before you start / 用意するもの
 
 - Blender 4.5 (made with 4.5.18), an NVIDIA RTX GPU for Cycles OptiX, ffmpeg, and the Python environment from `uv sync`

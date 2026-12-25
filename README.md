@@ -42,6 +42,10 @@ Each film is about two minutes, with music and sound. Captions are in Japanese.
 
 Nothing in the build-up is staged from imagination: the films re-render the shapes saved during design. Light running along the shafts and spinning pulleys are visual effects.
 
+**How were these films made?** [Making Film Playbook](https://github.com/Sunwood-ai-labs/making-film-playbook) covers the look, the scene order, camera, sound and checks, and includes an agent skill.
+
+[![Making Film Playbook: how to make a film from saved design versions](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/assets/readme/header.png)](https://github.com/Sunwood-ai-labs/making-film-playbook)
+
 ## 🛠️ Build a car
 
 You need [uv](https://docs.astral.sh/uv/). The code was run on Windows 11 with Python 3.12; the race numbers and preview labels use Windows fonts.

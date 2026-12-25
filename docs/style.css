@@ -74,6 +74,7 @@ figcaption{display:flex;gap:18px;align-items:baseline;margin-top:14px;min-height
 #make{background:#121416}
 pre{overflow:auto;margin:28px 0;padding:22px 0;border-block:1px solid var(--line);font:15px/1.9 Consolas,"SFMono-Regular",Menlo,monospace}
 footer{padding:34px clamp(20px,4vw,56px) 50px;color:var(--dim);font-size:15px}
+footer a{color:inherit}footer p+p{margin-top:8px}
 
 @media (min-width:821px){
   #who{transition:opacity .4s}

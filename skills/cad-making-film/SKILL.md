@@ -43,6 +43,8 @@ Rebuild from the source in an empty folder before calling the design finished.
 
 ## 4. Build the film
 
+For the look, story, camera, sound and checks, use the `making-film` skill in [making-film-playbook](https://github.com/Sunwood-ai-labs/making-film-playbook/tree/main/skills/making-film).
+
 Read [film/README.md](../../film/README.md) and reuse the closest `one_<car>.py`.
 
 - Order: a line becomes a volume, the first version grows, the failure is shown, the design is reconsidered, the second version grows, the finished car moves.
