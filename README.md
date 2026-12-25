@@ -54,7 +54,7 @@ cd cars/kagari86
 uv run python car.py
 ```
 
-This rebuilds every part and writes `model.step`, `model.glb` and preview images. On a 32-thread PC, KAGARI took about 2 minutes and HITOKOBU 4 minutes. KIRISAME also checks every pair of parts for collisions and takes longer.
+This rebuilds every part and writes `model.step`, `model.glb` and preview images. On a 32-thread PC, KAGARI took about 2 minutes and HITOKOBU 4 minutes. KIRISAME took between 6 and 7 minutes because it also checks parts for collisions.
 
 To skip the build, download the finished STEP and GLB files from the [latest release](https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery/releases/latest).
 
@@ -89,7 +89,7 @@ scripts/   repository checks
 
 ## 📐 What was checked
 
-- KAGARI and HITOKOBU were rebuilt from this repository's code in an empty folder. Part names and bounding boxes matched the originals exactly.
+- All three cars were rebuilt from this repository's code in an empty folder. Part names and bounding boxes matched the originals exactly.
 - The KAGARI film was assembled again from its rendered frames with this code. The picture matched the published film bit for bit.
 - The cars are fictional. Weights and performance are design calculations based on assumptions, not tests of a real vehicle.
 
