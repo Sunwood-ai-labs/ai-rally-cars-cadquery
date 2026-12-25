@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIが設計したラリーカー3台を、部品から組み立てる</title>
+<meta name="description" content="Opus 5.6・Sonnet 5.6・GLM 5.4 が CadQuery で設計した架空のラリーカー3台。ブラウザで部品から組み立て、中身を透かし、途中の版をめくれます。">
+<meta property="og:title" content="AI Rally Cars in CadQuery">
+<meta property="og:image" content="https://sunwood-ai-labs.github.io/ai-rally-cars-cadquery/media/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#revisions" data-t="skip"></a>
+<header>
+  <p class="mark">AI Rally Cars</p>
+  <nav><a id="lang" href="?lang=en" hreflang="en">English</a><a href="https://github.com/Sunwood-ai-labs/ai-rally-cars-cadquery" data-t="code"></a></nav>
+</header>
+<main>
+<section id="stage" aria-labelledby="name">
+  <canvas id="gl" data-ta="canvas"></canvas>
+  <p id="load" role="status"></p>
+  <div id="who">
+    <p id="where"></p>
+    <h1 id="name"></h1>
+    <p id="idea"></p>
+    <dl id="spec"></dl>
+  </div>
+  <div id="cars" role="group" data-ta="cars"></div>
+  <div id="ctl">
+    <div id="modes" role="group" data-ta="modesL"></div>
+    <div id="asm"><button id="play" type="button"></button><input id="t" type="range" min="0" max="1000" value="1000" data-ta="scrub"><output id="count" for="t"></output></div>
+  </div>
+  <p id="picked" aria-live="polite"></p>
+</section>
+<section id="revisions">
+  <div class="txt"><h2 data-t="revH"></h2><p data-t="revP"></p></div>
+  <figure><div id="shot" role="img"></div><figcaption><strong id="rn"></strong><span id="rnote"></span></figcaption></figure>
+  <input id="r" type="range" min="0" value="0" data-ta="revScrub">
+</section>
+<section id="why">
+  <h2 data-t="whyH"></h2>
+  <div id="whyT"></div>
+</section>
+<section id="film">
+  <div class="txt"><h2 data-t="filmH"></h2><p data-t="filmP"></p></div>
+  <video id="v" controls playsinline preload="none"></video>
+</section>
+<section id="make">
+  <h2 data-t="makeH"></h2><p data-t="makeP"></p>
+  <pre tabindex="0"><code id="cmd"></code></pre>
+  <p><a id="src" data-t="src"></a></p>
+</section>
+</main>
+<footer><p data-t="foot"></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
