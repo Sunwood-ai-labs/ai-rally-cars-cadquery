@@ -1,0 +1,4 @@
+"""HITOKOBU DR41 の作り直しの場面。言葉と数字は sonnet/ENGINEERING.md・worklog.jsonl の記録から"""
+OPEN="^(body|door_|hood|trunk|roof|glass|livery|aero)"
+B=[("rethink","rethink",9.5,dict(cp=21,keep="(?i)^(chassis_(engine|intake|exhaust|gearbox|diff|propshaft)|susp_)",front="(?i)^chassis_(engine|intake|exhaust|gearbox|propshaft_front)",flow="(?i)^chassis_(engine_(block|head)|gearbox|diff|propshaft)|driveshaft"))]
+CODE=[('low=xloft([(-2230,[(0,560),(800,560),(880,1100),(0,1100)]),','HW'),(' (0,[(0,430),(900,430),(900,1100),(0,1100)]),','ZB'),(' (2250,[(0,640),(650,640),(650,830),(0,830)])],True)','ZS'),('hump=xloft([(-2150,[(0,1080),(780,1080),(560,1150),(0,1150)]),','ZP'),(' (-450,[(0,1080),(850,1080),(640,1700),(0,1700)]),','ZC'),(' (450,[(0,1080),(850,1080),(630,1620),(0,1620)]),','ZC'),('P+=[K.part("Body_lower_block","body",8,YEL,low),K.part("Body_hump_block",…','S')]   # 最初に書いた body.py の行そのもの

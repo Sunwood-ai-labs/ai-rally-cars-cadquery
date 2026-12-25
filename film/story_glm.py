@@ -1,0 +1,5 @@
+"""KIRISAME 13 の作り直しの場面。言葉と数字は glm/ENGINEERING.md・REVIEW.md・worklog.jsonl の記録から"""
+OPEN="^(body|door_|hood|trunk|roof|glass|livery|aero|fender|lights|trim)"
+_E="Engine_|Gearbox|Intake_man|Exhaust_man|Turbo|Clutch"
+B=[("rethink","rethink",9.5,dict(cp=23,keep=f"^({_E}|Propshaft|Front_diff|Rear_diff|Upright|Lower_arm|Upper_arm|Damper|Spring|Tie_rod|Toe_link|Driveshaft)",front=f"^({_E})",flow="^(Engine_(block|head)|Gearbox|Propshaft|Front_diff|Rear_diff|Driveshaft)"))]
+CODE=[('W = Pchip([XR, -1800, -1650, -1300, …, XF], [790, 830, 852, …])','HW'),('ZB = Pchip([XR, -1780, -1500, …, XF], [290, 225, 205, …])','ZB'),('ZT = Pchip([XR, -1200, -600, …, XF], [975, 950, 920, …])','ZS'),('SW = Pchip([XR, -1300, 0, 1300, XF], [130, 150, 150, 150, 110])','ZP'),('return float(ZT(x)) + (ZROOF - float(ZT(X_COWL))) * s ** .9','ZC'),('XL = [-1880, -1830, -1760, -1650, -1500, -1260, -1000, …]','R'),('shell = body_outer().cut(B.loft_cabin(B.X_RB, B.X_FW, 22.).val())…','S')]   # 最初に書いた carbody.py・car.py の行（…は省略）
