@@ -42,9 +42,9 @@
 
 車ができていく場面は、設計中に保存された形をそのまま描き直したものです。軸を流れる光と滑車の回転は映像の演出です。
 
-**この動画の作り方**は、[Making Film Playbook](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/README.ja.md) にまとめました。見た目の決まり、場面の順番、カメラ、音、確かめ方と、AIエージェント用のスキルがあります。
+**この動画の作り方**は、[Making Film Playbook](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/README.ja.md) にまとめました。見た目の決まり、場面の順番、カメラ、音、確かめ方と、AIエージェント用のスキルがあります。
 
-[![メイキング動画の作り方](https://raw.githubusercontent.com/Sunwood-ai-labs/making-film-playbook/main/assets/readme/header.ja.png)](https://github.com/Sunwood-ai-labs/making-film-playbook/blob/main/README.ja.md)
+[![メイキング動画の作り方](https://raw.githubusercontent.com/Sunwood-ai-labs/dark-studio-xray-making-film/main/assets/readme/header.ja.png)](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/blob/main/README.ja.md)
 
 ## 🛠️ 車を作り直す
 

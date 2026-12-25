@@ -43,7 +43,7 @@ Rebuild from the source in an empty folder before calling the design finished.
 
 ## 4. Build the film
 
-For the look, story, camera, sound and checks, use the `dark-studio-xray-making-film` skill in [making-film-playbook](https://github.com/Sunwood-ai-labs/making-film-playbook/tree/main/skills/dark-studio-xray-making-film).
+For the look, story, camera, sound and checks, use the `dark-studio-xray-making-film` skill in [dark-studio-xray-making-film](https://github.com/Sunwood-ai-labs/dark-studio-xray-making-film/tree/main/skills/dark-studio-xray-making-film).
 
 Read [film/README.md](../../film/README.md) and reuse the closest `one_<car>.py`.
 

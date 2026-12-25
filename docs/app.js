@@ -11,7 +11,7 @@ document.documentElement.lang = L;
 document.title = t.title;
 document.querySelectorAll('[data-t]').forEach(e => e.textContent = t[e.dataset.t]);
 document.querySelectorAll('[data-ta]').forEach(e => e.setAttribute('aria-label', t[e.dataset.ta]));
-document.querySelector('#how').href = `https://sunwood-ai-labs.github.io/making-film-playbook/?lang=${L}`;
+document.querySelector('#how').href = `https://sunwood-ai-labs.github.io/dark-studio-xray-making-film/?lang=${L}`;
 
 /* ---------- 3D の舞台 ---------- */
 const canvas = $('#gl'), R = new THREE.WebGLRenderer({ canvas, antialias: true });
