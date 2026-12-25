@@ -47,6 +47,6 @@ PY=../.venv/Scripts/python.exe bash build.sh opus ../kagari.mp4 music/kagari86.w
 
 ## What was checked / 確かめた範囲
 
-One still per car was rendered with these scripts, and the KAGARI film was assembled again from its existing frames: the picture is identical to the published film. `render.sh` itself has not been run from start to finish in this repository layout.
+One still per car was rendered with these scripts, and the KAGARI film was assembled again from its existing frames: the picture is identical to the published film. `render.sh` was run from a fresh clone and the release zip on short ranges of all three shot types. A full render from start to finish has not been repeated in this layout.
 
-3台とも1枚ずつ描き、KAGARIは描画済みのコマから1本に組み直して、映像が公開版と同じになることを確かめました。`render.sh` を最初から最後まで通した確認は、このフォルダ構成ではまだしていません。
+3台とも1枚ずつ描き、KAGARIは描画済みのコマから1本に組み直して、映像が公開版と同じになることを確かめました。`render.sh` は、cloneしたコードとリリースのzipを使い、3種類の場面を短い区間だけ描いて動くことを確かめました。全編を最初から描き直す確認は、このフォルダ構成ではまだしていません。
